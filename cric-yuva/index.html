@@ -1,0 +1,4130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>CRIC YUVA</title>
+ <link rel="stylesheet" href="style.css">
+ <!-- ICONS -->
+ <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+ <!-- =========================================
+ CRIC YUVA APP
+ SCREEN 1 - SPLASH SCREEN
+ ========================================== -->
+ <section class="app-screen splash-screen active" id="screen1">
+ <div class="splash-bg"></div>
+ <div class="splash-content">
+ <div class="logo-box">
+ <img src="cric-yuva-logo.png" alt="Cric Yuva Logo" class="cric-yuva-logo">
+ </div>
+ <h1 class="app-name">
+ <span>CRIC</span>
+ <span class="orange-text">YUVA</span>
+ </h1>
+ <p class="tagline">
+ PLAY TOGETHER, WIN TOGETHER
+ </p>
+ <p class="version-text">
+ Version 1.0
+ </p>
+ <div class="loading-box">
+ <div class="loading-line">
+ <span></span>
+ </div>
+ <p>Loading...</p>
+ </div>
+ </div>
+ </section>
+
+ <!-- SCREEN 2 - LOGIN -->
+ <section class="app-screen login-screen" id="screen2">
+ <div class="login-top">
+ <div class="mini-logo">
+ <img src="cric-yuva-logo.png" alt="Cric Yuva Logo" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+ </div>
+ <h1>
+ CRIC <span>YUVA</span>
+ </h1>
+ <h2>Welcome Back!</h2>
+ <p>Please login to continue</p>
+ </div>
+
+ <div class="login-card">
+ <!-- MOBILE -->
+ <div class="input-box">
+ <i class="fa-solid fa-mobile-screen-button"></i>
+ <div class="input-content">
+ <label>Mobile Number</label>
+ <input
+ type="tel"
+ id="loginMobile"
+ placeholder="Enter your mobile number"
+ >
+ </div>
+ </div>
+
+ <!-- PASSWORD -->
+ <div class="input-box">
+ <i class="fa-solid fa-lock"></i>
+ <div class="input-content">
+ <label>Password</label>
+ <input
+ type="password"
+ id="loginPassword"
+ placeholder="Enter your password"
+ >
+ </div>
+ <button class="eye-button" id="loginEyeButton" type="button">
+ <i class="fa-regular fa-eye"></i>
+ </button>
+ </div>
+
+ <!-- LOGIN BUTTON -->
+ <button class="main-button" id="loginButton">
+ LOG IN
+ </button>
+
+ <div class="or-line">
+ <span></span>
+ <b>OR</b>
+ <span></span>
+ </div>
+
+ <p class="account-question">
+ Don't have an account?
+ </p>
+
+ <!-- CREATE ACCOUNT -->
+ <button class="outline-button" id="createAccountButton">
+ <i class="fa-regular fa-id-card"></i>
+ CREATE NEW ACCOUNT
+ </button>
+
+ <!-- FORGOT PASSWORD -->
+ <button class="text-button" id="forgotPasswordButton">
+ Forgot Password?
+ </button>
+ </div>
+ </section>
+
+ <!-- SCREEN 3 - CREATE ACCOUNT -->
+ <section class="app-screen create-screen" id="screen3">
+ <div class="page-header light-header">
+ <button class="back-button" type="button">
+ <i class="fa-solid fa-arrow-left"></i>
+ </button>
+ </div>
+
+ <div class="create-content">
+ <div class="create-title">
+ <h1>
+ CREATE<br>
+ <span>NEW ACCOUNT</span>
+ </h1>
+ <p>Join Cric Yuva Family!</p>
+ </div>
+
+ <!-- MOBILE -->
+ <div class="form-input">
+ <i class="fa-solid fa-mobile-screen-button"></i>
+ <div>
+ <label>Mobile Number</label>
+ <input
+ type="tel"
+ id="newMobile"
+ placeholder="Enter your mobile number"
+ >
+ </div>
+ </div>
+
+ <!-- PASSWORD -->
+ <div class="form-input">
+ <i class="fa-solid fa-lock"></i>
+ <div>
+ <label>Password</label>
+ <input
+ type="password"
+ id="newPassword"
+ placeholder="Enter your password"
+ >
+ </div>
+ <button class="eye-button" id="newPasswordEye" type="button">
+ <i class="fa-regular fa-eye"></i>
+ </button>
+ </div>
+
+ <!-- VERIFY PASSWORD -->
+ <div class="form-input">
+ <i class="fa-solid fa-lock"></i>
+ <div>
+ <label>Verify Password</label>
+ <input
+ type="password"
+ id="verifyPassword"
+ placeholder="Re-enter your password"
+ >
+ </div>
+ <button class="eye-button" id="verifyPasswordEye" type="button">
+ <i class="fa-regular fa-eye"></i>
+ </button>
+ </div>
+
+ <!-- SAVE -->
+ <button class="save-button" id="saveAccountButton">
+ SAVE
+ </button>
+ </div>
+ </section>
+
+ <!-- SCREEN 4 - PROFILE -->
+ <section class="app-screen profile-screen" id="screen4">
+ <div class="profile-header">
+ <button id="profileBackButton" type="button" class="back-icon-btn" title="Back to Home">
+ <i class="fa-solid fa-arrow-left"></i>
+ </button>
+ <h2>PLAYER PROFILE</h2>
+ <button id="headerLogoutButton" type="button" class="logout-icon-btn">
+ <i class="fa-solid fa-right-from-bracket"></i> LOG OUT
+ </button>
+ </div>
+ <div class="profile-container">
+
+ <!-- PROFILE PHOTO -->
+ <div class="profile-photo-area">
+ <div class="profile-photo" id="profilePhoto">
+ <span id="profileInitial">PLAYER</span>
+ </div>
+
+ <button class="photo-edit-btn" id="replacePhotoBtn" type="button">
+ <i class="fa-solid fa-camera"></i>
+ </button>
+
+ <input
+ type="file"
+ id="profilePhotoInput"
+ accept="image/*"
+ style="display:none"
+ >
+ </div>
+
+ <!-- PLAYER ID -->
+ <div class="player-id">
+ ID: <span id="playerId">CY20240001</span>
+ </div>
+
+ <!-- PROFILE DETAILS -->
+ <div class="profile-details">
+
+ <div class="profile-row">
+ <i class="fa-regular fa-user"></i>
+ <span>Name</span>
+ <input type="text" id="profileName" placeholder="Your Name">
+ </div>
+
+ <div class="profile-row">
+ <i class="fa-solid fa-mobile-screen-button"></i>
+ <span>Mobile</span>
+ <input type="tel" id="profileMobile" placeholder="Mobile Number">
+ </div>
+
+ <div class="profile-row">
+ <i class="fa-regular fa-envelope"></i>
+ <span>Email</span>
+ <input type="email" id="profileEmail" placeholder="Email Address">
+ </div>
+
+ <div class="profile-row">
+ <i class="fa-solid fa-shirt"></i>
+ <span>Jersey Name</span>
+ <input type="text" id="jerseyName" placeholder="Jersey Name">
+ </div>
+
+ <div class="profile-row">
+ <i class="fa-solid fa-hashtag"></i>
+ <span>Jersey Number</span>
+ <input type="number" id="jerseyNumber" placeholder="Jersey Number" min="0" max="999">
+ </div>
+
+ <div class="profile-row">
+ <i class="fa-solid fa-shirt"></i>
+ <span>Jersey Size</span>
+ <select id="jerseySize">
+ <option value="">Select</option>
+ <option value="S">S</option>
+ <option value="M">M</option>
+ <option value="L">L</option>
+ <option value="XL">XL</option>
+ <option value="XXL">XXL</option>
+ <option value="XXXL">XXXL</option>
+ </select>
+ </div>
+
+ <!-- PANT SIZE -->
+ <div class="profile-row">
+ <i class="fa-solid fa-person"></i>
+ <span>Pant Size</span>
+ <select id="pantSize">
+ <option value="">Select</option>
+ <option value="S">S</option>
+ <option value="M">M</option>
+ <option value="L">L</option>
+ <option value="XL">XL</option>
+ <option value="XXL">XXL</option>
+ <option value="XXXL">XXXL</option>
+ </select>
+ </div>
+
+ <div class="profile-row">
+ <i class="fa-regular fa-calendar"></i>
+ <span>Date of Birth</span>
+ <input type="date" id="dateOfBirth">
+ </div>
+
+ </div>
+
+ <button class="save-changes-button" id="saveProfileButton" type="button">
+ SAVE CHANGES
+ </button>
+
+ </div>
+ </section>
+
+ <!-- =========================================
+ SCREEN 5 - MAIN HOME PAGE
+ ========================================== -->
+ <section class="app-screen home-screen" id="screen5">
+ 
+ <!-- TOP BAR -->
+ <header class="home-top-bar">
+ <div class="top-bar-left">
+ <img src="cric-yuva-logo.png" alt="Cric Yuva Logo" class="home-logo-img">
+ <div class="home-brand-title">
+ <span>CRIC</span> <span class="orange-text">YUVA</span>
+ </div>
+ </div>
+ <div class="top-bar-actions">
+ <button type="button" class="top-action-btn" id="notifButton" title="Notifications">
+ <i class="fa-regular fa-bell"></i>
+ <span class="notif-badge"></span>
+ </button>
+ <button type="button" class="top-action-btn menu-hamburger-btn" id="homeMenuBtn" title="Menu">
+ <i class="fa-solid fa-bars"></i>
+ </button>
+ </div>
+ </header>
+
+ <!-- HOME MAIN SCROLLABLE CONTENT -->
+ <div class="home-scroll-content">
+
+ <!-- LIVE VIDEO & SCORECARD HERO SECTION -->
+ <div class="hero-live-section">
+ <div class="section-badge-bar">
+ <div class="live-status-pill">
+ <span class="live-pulse-dot"></span>
+ <span>MATCH IN PLAY</span>
+ </div>
+ <div class="live-stream-toggle">
+ <button type="button" class="stream-tab-btn active" id="btnShowVideo">
+ <i class="fa-solid fa-video"></i> Live Stream
+ </button>
+ <button type="button" class="stream-tab-btn" id="btnShowScorecard">
+ <i class="fa-solid fa-chart-simple"></i> Scorecard
+ </button>
+ </div>
+ </div>
+
+ <!-- VIDEO CONTAINER -->
+ <div class="live-video-card" id="liveVideoContainer">
+ <div class="video-mockup-wrapper">
+ <div class="video-overlay-header">
+ <span class="live-video-tag"><i class="fa-solid fa-circle"></i> LIVE STREAM</span>
+ <span class="viewer-count"><i class="fa-solid fa-eye"></i> 1.4K watching</span>
+ </div>
+ <div class="video-visual-bg">
+ <div class="cricket-pitch-visual">
+ <div class="pitch-stumps"></div>
+ <div class="pitch-batsman-silhouette"><i class="fa-solid fa-baseball-bat-ball"></i></div>
+ <div class="video-play-hint"><i class="fa-solid fa-play"></i> Cric Yuva HD Feed</div>
+ </div>
+ </div>
+ <div class="video-overlay-footer">
+ <span class="stream-title">Mumbai Yuva vs Delhi Strikers (T20 Semis)</span>
+ <button type="button" class="fullscreen-stream-btn" id="expandStreamBtn"><i class="fa-solid fa-expand"></i></button>
+ </div>
+ </div>
+
+ <!-- LIVE TICKER PATTI BELOW VIDEO -->
+ <div class="live-ticker-patti">
+ <div class="ticker-team-score">
+ <b>MUMBAI YUVA</b>
+ <span class="ticker-score">142/3 <small>(15.2 Ov)</small></span>
+ </div>
+ <div class="ticker-divider"></div>
+ <div class="ticker-rate-info">
+ <span>CRR: <b>9.26</b></span>
+ <span>Target: <b>186</b> <small>(Req: 44 off 28)</small></span>
+ </div>
+ </div>
+ </div>
+
+ <!-- SCORECARD VIEW (SHOWN IF TOGGLED OR NO VIDEO STREAM) -->
+ <div class="live-scorecard-fallback-card" id="liveScorecardContainer" style="display:none;">
+ <div class="scorecard-top-info">
+ <span class="tournament-tag">T20 PREMIER CUP • MATCH 14</span>
+ <span class="venue-text">Yuva Cricket Stadium, Ground A</span>
+ </div>
+
+ <div class="scorecard-teams-vs">
+ <div class="score-team-col">
+ <div class="team-initial-circle">MY</div>
+ <span class="team-name">Mumbai Yuva</span>
+ <span class="team-score-big">142/3</span>
+ <span class="team-overs">15.2 / 20 ov</span>
+ </div>
+ <div class="score-vs-divider">
+ <span class="vs-text">VS</span>
+ <span class="chase-equation">Need 44 runs<br>in 28 balls</span>
+ </div>
+ <div class="score-team-col">
+ <div class="team-initial-circle dark-circ">DS</div>
+ <span class="team-name">Delhi Strikers</span>
+ <span class="team-score-big">185/6</span>
+ <span class="team-overs">20.0 ov</span>
+ </div>
+ </div>
+
+ <div class="current-batsmen-row">
+ <div class="batsman-stat">
+ <span class="stat-name">🏏 R. Sharma *</span>
+ <span class="stat-fig">58 (34b)</span>
+ </div>
+ <div class="batsman-stat">
+ <span class="stat-name">🏏 V. Kohli</span>
+ <span class="stat-fig">42 (26b)</span>
+ </div>
+ </div>
+
+ <div class="current-over-row">
+ <span class="over-label">This Over:</span>
+ <div class="over-balls">
+ <span class="ball-dot">1</span>
+ <span class="ball-dot four">4</span>
+ <span class="ball-dot">2</span>
+ <span class="ball-dot six">6</span>
+ <span class="ball-dot wicket">W</span>
+ <span class="ball-dot active-ball">1</span>
+ </div>
+ </div>
+ </div>
+
+ <!-- STREAMING PLATFORMS ROW -->
+ <div class="streaming-platforms-bar">
+ <span class="stream-label">Stream on:</span>
+ <div class="stream-social-icons">
+ <button type="button" class="stream-btn yt" title="YouTube Live"><i class="fa-brands fa-youtube"></i> YouTube</button>
+ <button type="button" class="stream-btn insta" title="Instagram Live"><i class="fa-brands fa-instagram"></i> Insta</button>
+ <button type="button" class="stream-btn fb" title="Facebook Live"><i class="fa-brands fa-facebook-f"></i> FB</button>
+ <button type="button" class="stream-btn x" title="X (Twitter) Live"><i class="fa-brands fa-x-twitter"></i> X</button>
+ </div>
+ </div>
+ </div>
+
+ <!-- MAIN 4 OPTIONS GRID -->
+ <div class="main-options-section">
+ <h3 class="section-title">CRICKET HUB</h3>
+ <div class="main-options-grid">
+ 
+ <div class="option-card" id="optMyTeam">
+ <div class="option-icon-box">
+ <i class="fa-solid fa-users-viewfinder"></i>
+ </div>
+ <div class="option-info">
+ <h4>My Team</h4>
+ <p>Squad, playing 11 & stats</p>
+ </div>
+ <i class="fa-solid fa-chevron-right option-arrow"></i>
+ </div>
+
+ <div class="option-card" id="optMatches">
+ <div class="option-icon-box">
+ <i class="fa-solid fa-baseball-bat-ball"></i>
+ </div>
+ <div class="option-info">
+ <h4>Matches</h4>
+ <p>Live, upcoming & results</p>
+ </div>
+ <i class="fa-solid fa-chevron-right option-arrow"></i>
+ </div>
+
+ <div class="option-card" id="optTournament">
+ <div class="option-icon-box">
+ <i class="fa-solid fa-trophy"></i>
+ </div>
+ <div class="option-info">
+ <h4>Tournament</h4>
+ <p>Leagues, points table & fixtures</p>
+ </div>
+ <i class="fa-solid fa-chevron-right option-arrow"></i>
+ </div>
+
+ <div class="option-card" id="optStatistics">
+ <div class="option-icon-box">
+ <i class="fa-solid fa-chart-column"></i>
+ </div>
+ <div class="option-info">
+ <h4>Statistics</h4>
+ <p>Top runs, wickets & leaderboards</p>
+ </div>
+ <i class="fa-solid fa-chevron-right option-arrow"></i>
+ </div>
+
+ </div>
+ </div>
+
+ <!-- MATCH SECTION (SLIDE / TAB STYLE) -->
+ <div class="matches-slide-section">
+ <div class="section-header-row">
+ <h3 class="section-title">MATCH CENTER</h3>
+ <div class="match-slide-tabs">
+ <button type="button" class="match-tab-btn active" id="tabLiveMatches">Live (2)</button>
+ <button type="button" class="match-tab-btn" id="tabPastMatches">Past (4)</button>
+ </div>
+ </div>
+
+ <!-- LIVE MATCHES TAB CONTENT -->
+ <div class="match-cards-container" id="liveMatchesContainer">
+ 
+ <!-- MATCH CARD 1 -->
+ <div class="match-card">
+ <div class="match-card-header">
+ <span class="match-tag-name">T20 PREMIER LEAGUE • SEMI-FINAL</span>
+ <span class="match-live-chip"><i class="fa-solid fa-circle"></i> LIVE</span>
+ </div>
+ <div class="match-card-body">
+ <div class="team-score-row">
+ <div class="team-avatar-name">
+ <span class="team-initials">MY</span>
+ <span class="name">Mumbai Yuva</span>
+ </div>
+ <span class="runs">142/3 <small>(15.2)</small></span>
+ </div>
+ <div class="team-score-row opponent">
+ <div class="team-avatar-name">
+ <span class="team-initials dark">DS</span>
+ <span class="name">Delhi Strikers</span>
+ </div>
+ <span class="runs">185/6 <small>(20.0)</small></span>
+ </div>
+ </div>
+ <div class="match-card-footer">
+ <span class="match-summary-text">Mumbai Yuva need 44 runs in 28 balls</span>
+ <button type="button" class="card-action-btn view-scorecard-btn">Scorecard</button>
+ </div>
+ </div>
+
+ <!-- MATCH CARD 2 -->
+ <div class="match-card">
+ <div class="match-card-header">
+ <span class="match-tag-name">YUVA CUP • GROUP STAGE</span>
+ <span class="match-live-chip"><i class="fa-solid fa-circle"></i> LIVE</span>
+ </div>
+ <div class="match-card-body">
+ <div class="team-score-row">
+ <div class="team-avatar-name">
+ <span class="team-initials">PB</span>
+ <span class="name">Pune Blasters</span>
+ </div>
+ <span class="runs">88/1 <small>(8.4)</small></span>
+ </div>
+ <div class="team-score-row opponent">
+ <div class="team-avatar-name">
+ <span class="team-initials dark">GW</span>
+ <span class="name">Gujarat Warriors</span>
+ </div>
+ <span class="runs">156/8 <small>(20.0)</small></span>
+ </div>
+ </div>
+ <div class="match-card-footer">
+ <span class="match-summary-text">Pune Blasters need 69 runs in 68 balls</span>
+ <button type="button" class="card-action-btn view-scorecard-btn">Scorecard</button>
+ </div>
+ </div>
+
+ </div>
+
+ <!-- PAST MATCHES TAB CONTENT (HIDDEN BY DEFAULT) -->
+ <div class="match-cards-container" id="pastMatchesContainer" style="display:none;">
+ 
+ <!-- PAST MATCH 1 -->
+ <div class="match-card past-card">
+ <div class="match-card-header">
+ <span class="match-tag-name">CHAMPIONS TROPHY • FINAL</span>
+ <span class="match-past-chip">COMPLETED</span>
+ </div>
+ <div class="match-card-body">
+ <div class="team-score-row winner">
+ <div class="team-avatar-name">
+ <span class="team-initials">RK</span>
+ <span class="name">Royal Kings 👑</span>
+ </div>
+ <span class="runs">204/4 <small>(20.0)</small></span>
+ </div>
+ <div class="team-score-row opponent">
+ <div class="team-avatar-name">
+ <span class="team-initials dark">SS</span>
+ <span class="name">Super Stars</span>
+ </div>
+ <span class="runs">186/9 <small>(20.0)</small></span>
+ </div>
+ </div>
+ <div class="match-card-footer">
+ <span class="match-summary-text orange-text">Royal Kings won by 18 runs</span>
+ <button type="button" class="card-action-btn view-scorecard-btn">Scorecard</button>
+ </div>
+ </div>
+
+ <!-- PAST MATCH 2 -->
+ <div class="match-card past-card">
+ <div class="match-card-header">
+ <span class="match-tag-name">YUVA CUP • MATCH 12</span>
+ <span class="match-past-chip">COMPLETED</span>
+ </div>
+ <div class="match-card-body">
+ <div class="team-score-row winner">
+ <div class="team-avatar-name">
+ <span class="team-initials">CY</span>
+ <span class="name">Cric Yuva XI 👑</span>
+ </div>
+ <span class="runs">162/3 <small>(17.1)</small></span>
+ </div>
+ <div class="team-score-row opponent">
+ <div class="team-avatar-name">
+ <span class="team-initials dark">BL</span>
+ <span class="name">Bengal Lions</span>
+ </div>
+ <span class="runs">159/7 <small>(20.0)</small></span>
+ </div>
+ </div>
+ <div class="match-card-footer">
+ <span class="match-summary-text orange-text">Cric Yuva XI won by 7 wickets</span>
+ <button type="button" class="card-action-btn view-scorecard-btn">Scorecard</button>
+ </div>
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <!-- BOTTOM NAVIGATION BAR -->
+ <nav class="home-bottom-nav">
+ <button type="button" class="nav-item active" id="navHome">
+ <i class="fa-solid fa-house"></i>
+ <span>Home</span>
+ </button>
+ <button type="button" class="nav-item" id="navMatches">
+ <i class="fa-solid fa-baseball-bat-ball"></i>
+ <span>Matches</span>
+ </button>
+ 
+ <!-- CENTER PLUS BUTTON -->
+ <div class="nav-center-plus-wrapper">
+ <button type="button" class="center-plus-button" id="centerPlusBtn" title="Quick Actions">
+ <i class="fa-solid fa-plus"></i>
+ </button>
+ </div>
+
+ <button type="button" class="nav-item" id="navUpdates">
+ <i class="fa-solid fa-newspaper"></i>
+ <span>Updates</span>
+ </button>
+ <button type="button" class="nav-item" id="navMenu">
+ <i class="fa-solid fa-bars"></i>
+ <span>Menu</span>
+ </button>
+ </nav>
+
+ </section>
+
+ <!-- =========================================
+ SCREEN 6 - MY TEAM PAGE
+ ========================================== -->
+ <section class="app-screen my-team-screen" id="screen6">
+ 
+ <!-- TOP BAR -->
+ <header class="team-top-bar">
+ <div class="team-top-left">
+ <button id="teamBackButton" type="button" class="back-icon-btn" title="Back to Home">
+ <i class="fa-solid fa-arrow-left"></i>
+ </button>
+ <div class="team-brand">
+ <img src="cric-yuva-logo.png" alt="Cric Yuva Logo" class="home-logo-img">
+ <div class="team-brand-title">
+ <span>CRIC</span> <span class="orange-text">YUVA</span>
+ </div>
+ </div>
+ </div>
+ <div class="team-top-center">
+ <h2 class="team-page-title">MY TEAM</h2>
+ </div>
+ <div class="team-top-actions">
+ <button type="button" class="top-action-btn" id="teamTopActionBtn" title="Team Options">
+ <i class="fa-solid fa-pen-to-square"></i>
+ </button>
+ </div>
+ </header>
+
+ <!-- MAIN SCROLLABLE CONTENT FOR TEAM -->
+ <div class="team-scroll-content">
+
+ <!-- EMPTY STATE: IF NO TEAM CREATED -->
+ <div class="no-team-container" id="noTeamContainer" style="display:none;">
+ <div class="no-team-card">
+ <div class="no-team-icon-circle">
+ <i class="fa-solid fa-users-viewfinder"></i>
+ </div>
+ <h3>NO TEAM CREATED YET</h3>
+ <p>Assemble your championship squad, assign captaincy, manage player roles, and prepare for upcoming cricket tournaments.</p>
+ <button type="button" class="btn-create-team-primary" id="btnCreateTeamOpen">
+ <i class="fa-solid fa-plus"></i> CREATE TEAM
+ </button>
+ </div>
+ </div>
+
+ <!-- ACTIVE TEAM STATE: IF TEAM EXISTS -->
+ <div class="active-team-container" id="activeTeamContainer">
+ 
+ <!-- TEAM HERO CARD -->
+ <div class="team-hero-card">
+ <div class="team-hero-header">
+ <div class="team-logo-wrapper" id="teamLogoDisplay">
+ <div class="team-logo-initials" id="teamLogoInitials">MY</div>
+ </div>
+ <div class="team-meta-info">
+ <div class="team-badge-pill">OFFICIAL SQUAD</div>
+ <h3 class="team-name-title" id="teamNameDisplay">Mumbai Yuva XI</h3>
+ <div class="team-quick-tags">
+ <span class="squad-count-chip" id="teamTotalPlayersCount">
+ <i class="fa-solid fa-users"></i> 11 Players
+ </span>
+ <span class="status-chip active">
+ <i class="fa-solid fa-circle"></i> Active Squad
+ </span>
+ </div>
+ </div>
+ <button type="button" class="team-edit-btn" id="btnEditTeamOpen" title="Edit Team Details">
+ <i class="fa-solid fa-pen-to-square"></i>
+ </button>
+ </div>
+
+ <!-- CAPTAIN & VICE-CAPTAIN SUMMARY STRIP -->
+ <div class="team-leaders-strip">
+ <div class="leader-box captain-box">
+ <div class="leader-icon-badge">👑</div>
+ <div class="leader-text">
+ <small>CAPTAIN (C)</small>
+ <strong id="teamCaptainDisplay">R. Sharma</strong>
+ </div>
+ </div>
+ <div class="leader-box vice-captain-box">
+ <div class="leader-icon-badge">🎖️</div>
+ <div class="leader-text">
+ <small>VICE-CAPTAIN (VC)</small>
+ <strong id="teamViceCaptainDisplay">V. Kohli</strong>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <!-- SQUAD ROLES FILTER & COUNTS BAR -->
+ <div class="squad-filter-section">
+ <div class="squad-section-heading">
+ <h4>SQUAD PLAYERS (<span id="squadListCount">11</span>)</h4>
+ <button type="button" class="btn-add-player-cta" id="btnAddPlayerOpen">
+ <i class="fa-solid fa-user-plus"></i> Add Player
+ </button>
+ </div>
+
+ <div class="roles-pills-scroll">
+ <button type="button" class="role-filter-chip active" data-filter="all">All (<span id="countAll">11</span>)</button>
+ <button type="button" class="role-filter-chip" data-filter="Batsman">Batsmen (<span id="countBat">4</span>)</button>
+ <button type="button" class="role-filter-chip" data-filter="Bowler">Bowlers (<span id="countBowl">4</span>)</button>
+ <button type="button" class="role-filter-chip" data-filter="All-Rounder">All-Rounders (<span id="countAllR">2</span>)</button>
+ <button type="button" class="role-filter-chip" data-filter="Wicket Keeper">Wicket Keepers (<span id="countWk">1</span>)</button>
+ </div>
+ </div>
+
+ <!-- PLAYERS LIST CONTAINER -->
+ <div class="players-list-container" id="playersListContainer">
+ <!-- Dynamic Player Cards rendered via JS -->
+ </div>
+
+ <!-- TEAM FOOTER ACTIONS -->
+ <div class="team-footer-actions">
+ <button type="button" class="btn-reset-team" id="btnResetTeam">
+ <i class="fa-solid fa-rotate-right"></i> Reset to Default Squad
+ </button>
+ </div>
+
+ </div>
+
+ </div>
+
+ </section>
+
+ <!-- =========================================
+ SCREEN 7 - START MATCH SETUP PAGE
+ ========================================== -->
+ <section class="app-screen start-match-screen" id="screen7">
+ 
+ <!-- TOP BAR -->
+ <header class="match-top-bar">
+ <div class="match-top-left">
+ <button id="startMatchBackButton" type="button" class="back-icon-btn" title="Back to Home">
+ <i class="fa-solid fa-arrow-left"></i>
+ </button>
+ <div class="match-brand">
+ <img src="cric-yuva-logo.png" alt="Cric Yuva Logo" class="home-logo-img">
+ <div class="match-brand-title">
+ <span>CRIC</span> <span class="orange-text">YUVA</span>
+ </div>
+ </div>
+ </div>
+ <div class="match-top-center">
+ <h2 class="match-page-title">START MATCH</h2>
+ </div>
+ <div class="match-top-actions">
+ <span class="step-counter-pill" id="matchStepCounterPill">Step 1/3</span>
+ </div>
+ </header>
+
+ <!-- SETUP PROGRESS STEPPER BAR -->
+ <div class="match-stepper-container">
+ <div class="stepper-step active" id="stepIndicator1" data-step="1">
+ <div class="step-num"><i class="fa-solid fa-gear"></i></div>
+ <span>Match Setup</span>
+ </div>
+ <div class="stepper-line" id="stepLine1"></div>
+ <div class="stepper-step" id="stepIndicator2" data-step="2">
+ <div class="step-num"><i class="fa-solid fa-users"></i></div>
+ <span>Playing XI</span>
+ </div>
+ <div class="stepper-line" id="stepLine2"></div>
+ <div class="stepper-step" id="stepIndicator3" data-step="3">
+ <div class="step-num"><i class="fa-solid fa-coins"></i></div>
+ <span>Toss & Play</span>
+ </div>
+ </div>
+
+ <!-- MAIN SCROLLABLE CONTAINER FOR WIZARD -->
+ <div class="match-wizard-content">
+
+ <!-- ================= STEP 1: MATCH DETAILS ================= -->
+ <div class="wizard-step-card active" id="wizardStep1">
+ <div class="card-section-header">
+ <div class="header-icon"><i class="fa-solid fa-trophy"></i></div>
+ <div>
+ <h3>Match Information & Teams</h3>
+ <p>Select competing teams, match format, tournament, and venue.</p>
+ </div>
+ </div>
+
+ <form id="matchSetupForm" class="setup-inner-form">
+ 
+ <!-- TEAM SELECTION DUAL CARD -->
+ <div class="teams-versus-card">
+ 
+ <!-- TEAM A -->
+ <div class="team-select-column">
+ <span class="team-label-tag team-a-tag">TEAM A</span>
+ <div class="team-avatar-mini" id="teamAPreviewAvatar">
+ <i class="fa-solid fa-shield-halved"></i>
+ </div>
+ <div class="form-group-field">
+ <label for="selectTeamA" class="mini-label">Select Team A <span class="req">*</span></label>
+ <select id="selectTeamA" class="match-select-input" required>
+ <option value="my_team">🏏 Mumbai Yuva XI (My Team)</option>
+ <option value="Delhi Strikers">Delhi Strikers</option>
+ <option value="Royal Kings Bangalore">Royal Kings Bangalore</option>
+ <option value="Chennai Super XI">Chennai Super XI</option>
+ <option value="Gujarat Warriors">Gujarat Warriors</option>
+ <option value="custom">➕ Custom Team...</option>
+ </select>
+ </div>
+ <input type="text" id="inputCustomTeamA" class="custom-team-input" placeholder="Enter Team A Name" style="display:none;">
+ </div>
+
+ <div class="versus-divider">
+ <div class="vs-circle">VS</div>
+ </div>
+
+ <!-- TEAM B -->
+ <div class="team-select-column">
+ <span class="team-label-tag team-b-tag">TEAM B</span>
+ <div class="team-avatar-mini" id="teamBPreviewAvatar">
+ <i class="fa-solid fa-shield"></i>
+ </div>
+ <div class="form-group-field">
+ <label for="selectTeamB" class="mini-label">Select Team B <span class="req">*</span></label>
+ <select id="selectTeamB" class="match-select-input" required>
+ <option value="Delhi Strikers">Delhi Strikers</option>
+ <option value="Royal Kings Bangalore">Royal Kings Bangalore</option>
+ <option value="Chennai Super XI">Chennai Super XI</option>
+ <option value="Gujarat Warriors">Gujarat Warriors</option>
+ <option value="Pune Blasters">Pune Blasters</option>
+ <option value="Bengal Lions">Bengal Lions</option>
+ <option value="my_team">🏏 Mumbai Yuva XI (My Team)</option>
+ <option value="custom">➕ Custom Opponent...</option>
+ </select>
+ </div>
+ <input type="text" id="inputCustomTeamB" class="custom-team-input" placeholder="Enter Team B Name" style="display:none;">
+ </div>
+
+ </div>
+
+ <!-- MATCH TITLE -->
+ <div class="form-group-field">
+ <label for="inputMatchTitle" class="form-label-styled">Match Title / Name <span class="req">*</span></label>
+ <div class="styled-input-box">
+ <i class="fa-solid fa-font"></i>
+ <input type="text" id="inputMatchTitle" placeholder="e.g. Yuva T20 Championship - Match 1" value="Yuva T20 Clash 2026" required>
+ </div>
+ </div>
+
+ <!-- MATCH TYPE (PRACTICE VS TOURNAMENT) -->
+ <div class="form-group-field">
+ <label class="form-label-styled">Match Type <span class="req">*</span></label>
+ <div class="pill-toggle-group">
+ <label class="pill-toggle-label">
+ <input type="radio" name="matchTypeRadio" value="Tournament Match" checked>
+ <span class="pill-toggle-btn"><i class="fa-solid fa-trophy"></i> Tournament Match</span>
+ </label>
+ <label class="pill-toggle-label">
+ <input type="radio" name="matchTypeRadio" value="Practice Match">
+ <span class="pill-toggle-btn"><i class="fa-solid fa-baseball-bat-ball"></i> Practice Match</span>
+ </label>
+ </div>
+ </div>
+
+ <!-- TOURNAMENT SELECTION -->
+ <div class="form-group-field" id="tournamentSelectGroup">
+ <label for="selectTournament" class="form-label-styled">Tournament / Series</label>
+ <div class="styled-input-box">
+ <i class="fa-solid fa-medal"></i>
+ <select id="selectTournament">
+ <option value="Cric Yuva Premier Cup 2026">🏆 Cric Yuva Premier Cup 2026</option>
+ <option value="Yuva Champions Trophy">🥇 Yuva Champions Trophy</option>
+ <option value="Monsoon Super League">🌧️ Monsoon Super League</option>
+ <option value="City Club Championship">🏙️ City Club Championship</option>
+ <option value="Bilateral Friendly Cup">🤝 Bilateral Friendly Cup</option>
+ <option value="Custom">➕ Custom Series Name...</option>
+ </select>
+ </div>
+ <input type="text" id="inputCustomTournament" class="custom-team-input" placeholder="Enter Tournament Name" style="display:none; margin-top: 6px;">
+ </div>
+
+ <!-- OVERS SELECTION -->
+ <div class="form-group-field">
+ <label class="form-label-styled">Number of Overs per Inning <span class="req">*</span></label>
+ <div class="overs-quick-pills">
+ <button type="button" class="overs-chip" data-overs="5">5 Ov</button>
+ <button type="button" class="overs-chip" data-overs="10">10 Ov</button>
+ <button type="button" class="overs-chip" data-overs="15">15 Ov</button>
+ <button type="button" class="overs-chip active" data-overs="20">20 Ov (T20)</button>
+ <button type="button" class="overs-chip" data-overs="50">50 Ov (ODI)</button>
+ </div>
+ <div class="styled-input-box" style="margin-top: 8px;">
+ <i class="fa-solid fa-stopwatch"></i>
+ <input type="number" id="inputCustomOvers" placeholder="Custom Overs (1 - 50)" value="20" min="1" max="50" required>
+ </div>
+ </div>
+
+ <!-- GROUND / VENUE -->
+ <div class="form-group-field">
+ <label for="inputGroundName" class="form-label-styled">Ground Name & Location <span class="req">*</span></label>
+ <div class="styled-input-box">
+ <i class="fa-solid fa-location-dot"></i>
+ <input type="text" id="inputGroundName" placeholder="e.g. Wankhede Turf, Mumbai" value="Wankhede Cricket Ground, Mumbai" required>
+ </div>
+ </div>
+
+ <!-- MATCH DATE & TIME -->
+ <div class="form-row-dual">
+ <div class="form-group-field">
+ <label for="inputMatchDate" class="form-label-styled">Match Date <span class="req">*</span></label>
+ <div class="styled-input-box">
+ <i class="fa-regular fa-calendar"></i>
+ <input type="date" id="inputMatchDate" required>
+ </div>
+ </div>
+ <div class="form-group-field">
+ <label for="inputMatchTime" class="form-label-styled">Match Time <span class="req">*</span></label>
+ <div class="styled-input-box">
+ <i class="fa-regular fa-clock"></i>
+ <input type="time" id="inputMatchTime" required>
+ </div>
+ </div>
+ </div>
+
+ <!-- ACTION BUTTON TO GO TO STEP 2 -->
+ <div class="wizard-action-footer">
+ <button type="button" class="btn-wizard-next" id="btnGoToStep2">
+ <span>Next: Select Playing XI</span>
+ <i class="fa-solid fa-arrow-right"></i>
+ </button>
+ </div>
+
+ </form>
+ </div>
+
+
+ <!-- ================= STEP 2: PLAYING XI SELECTION ================= -->
+ <div class="wizard-step-card" id="wizardStep2" style="display:none;">
+ <div class="card-section-header">
+ <div class="header-icon"><i class="fa-solid fa-users"></i></div>
+ <div>
+ <h3>Select Playing XI Squads</h3>
+ <p>Pick the playing players for both teams. No duplicate selections allowed.</p>
+ </div>
+ </div>
+
+ <!-- TEAM SQUAD TABS -->
+ <div class="squad-team-tabs">
+ <button type="button" class="squad-tab-btn active" id="tabSquadTeamA">
+ <span class="tab-team-name" id="tabTeamANameDisplay">Team A</span>
+ <span class="tab-count-badge" id="badgeCountTeamA">11 Selected</span>
+ </button>
+ <button type="button" class="squad-tab-btn" id="tabSquadTeamB">
+ <span class="tab-team-name" id="tabTeamBNameDisplay">Team B</span>
+ <span class="tab-count-badge" id="badgeCountTeamB">11 Selected</span>
+ </button>
+ </div>
+
+ <!-- QUICK SELECTION HELPER -->
+ <div class="squad-tools-bar">
+ <span class="squad-selection-status" id="squadSelectionStatusText">Selecting Playing XI for Team A</span>
+ <div class="squad-tool-actions">
+ <button type="button" class="btn-squad-tool" id="btnSelectAllSquad">
+ <i class="fa-solid fa-check-double"></i> Select All
+ </button>
+ <button type="button" class="btn-squad-tool" id="btnClearSquad">
+ <i class="fa-solid fa-rotate-left"></i> Reset
+ </button>
+ </div>
+ </div>
+
+ <!-- PLAYERS LIST FOR ACTIVE SQUAD TAB -->
+ <div class="playing-xi-list" id="playingXiListContainer">
+ <!-- Dynamically populated roster list -->
+ </div>
+
+ <!-- SELECTED PLAYERS SUMMARY STRIP -->
+ <div class="selected-players-tray">
+ <div class="tray-header">
+ <strong>Selected Lineup (<span id="trayCountDisplay">11</span> Players):</strong>
+ </div>
+ <div class="tray-chips-container" id="trayChipsContainer">
+ <!-- Rendered selected player pills -->
+ </div>
+ </div>
+
+ <!-- STEP 2 NAVIGATION BUTTONS -->
+ <div class="wizard-dual-actions">
+ <button type="button" class="btn-wizard-prev" id="btnBackToStep1">
+ <i class="fa-solid fa-arrow-left"></i>
+ <span>Back</span>
+ </button>
+ <button type="button" class="btn-wizard-next" id="btnGoToStep3">
+ <span>Next: Conduct Toss</span>
+ <i class="fa-solid fa-arrow-right"></i>
+ </button>
+ </div>
+ </div>
+
+
+ <!-- ================= STEP 3: TOSS & START MATCH ================= -->
+ <div class="wizard-step-card" id="wizardStep3" style="display:none;">
+ <div class="card-section-header">
+ <div class="header-icon"><i class="fa-solid fa-coins"></i></div>
+ <div>
+ <h3>Coin Toss & Final Launch</h3>
+ <p>Spin the digital toss coin, record the captain's decision, and launch scoring.</p>
+ </div>
+ </div>
+
+ <!-- INTERACTIVE COIN TOSS WIDGET -->
+ <div class="coin-toss-box">
+ <div class="coin-visual-wrapper">
+ <div class="toss-coin" id="tossCoin">
+ <div class="coin-side coin-heads">
+ <span class="coin-emblem">🪙</span>
+ <strong>HEADS</strong>
+ </div>
+ <div class="coin-side coin-tails">
+ <span class="coin-emblem">🏏</span>
+ <strong>TAILS</strong>
+ </div>
+ </div>
+ </div>
+
+ <div class="toss-result-banner" id="tossResultBanner">
+ <span>Tap "Flip Coin" to conduct live toss</span>
+ </div>
+
+ <button type="button" class="btn-flip-coin" id="btnFlipCoin">
+ <i class="fa-solid fa-arrows-rotate"></i> FLIP COIN
+ </button>
+ </div>
+
+ <!-- TOSS WINNER SELECTION -->
+ <div class="form-group-field">
+ <label class="form-label-styled">Who won the toss? <span class="req">*</span></label>
+ <div class="toss-teams-selector" id="tossWinnerSelector">
+ <label class="toss-team-option">
+ <input type="radio" name="tossWinnerRadio" value="teamA" id="tossWinnerTeamA" checked>
+ <div class="toss-option-card">
+ <div class="toss-opt-badge">TEAM A</div>
+ <strong id="tossLabelTeamA">Mumbai Yuva XI</strong>
+ </div>
+ </label>
+ <label class="toss-team-option">
+ <input type="radio" name="tossWinnerRadio" value="teamB" id="tossWinnerTeamB">
+ <div class="toss-option-card">
+ <div class="toss-opt-badge">TEAM B</div>
+ <strong id="tossLabelTeamB">Delhi Strikers</strong>
+ </div>
+ </label>
+ </div>
+ </div>
+
+ <!-- TOSS DECISION (BAT OR BOWL) -->
+ <div class="form-group-field">
+ <label class="form-label-styled">Elected To: <span class="req">*</span></label>
+ <div class="pill-toggle-group">
+ <label class="pill-toggle-label">
+ <input type="radio" name="tossDecisionRadio" value="Bat" checked>
+ <span class="pill-toggle-btn"><i class="fa-solid fa-baseball-bat-ball"></i> Bat First</span>
+ </label>
+ <label class="pill-toggle-label">
+ <input type="radio" name="tossDecisionRadio" value="Bowl">
+ <span class="pill-toggle-btn"><i class="fa-solid fa-bullseye"></i> Bowl First</span>
+ </label>
+ </div>
+ </div>
+
+ <!-- TOSS LIVE DECISION SUMMARY STRIP -->
+ <div class="toss-official-callout" id="tossOfficialCallout">
+ <div class="callout-icon">📢</div>
+ <div class="callout-text">
+ <strong id="tossCalloutHeading">TOSS RESULT</strong>
+ <p id="tossCalloutSentence">Mumbai Yuva XI won the toss and elected to BAT first.</p>
+ </div>
+ </div>
+
+ <!-- MATCH SUMMARY CARD BEFORE START -->
+ <div class="match-preflight-summary">
+ <h4><i class="fa-solid fa-clipboard-check"></i> Match Confirmation</h4>
+ <div class="summary-key-values">
+ <div class="summary-item">
+ <span>Fixture:</span>
+ <strong id="sumFixture">Team A vs Team B</strong>
+ </div>
+ <div class="summary-item">
+ <span>Format:</span>
+ <strong id="sumFormat">20 Overs • Tournament Match</strong>
+ </div>
+ <div class="summary-item">
+ <span>Venue:</span>
+ <strong id="sumVenue">Wankhede Stadium</strong>
+ </div>
+ <div class="summary-item">
+ <span>1st Inning:</span>
+ <strong id="sumBattingFirst" class="orange-text">Batting: Team A</strong>
+ </div>
+ </div>
+ </div>
+
+ <!-- STEP 3 NAVIGATION & START MATCH BUTTON -->
+ <div class="wizard-dual-actions">
+ <button type="button" class="btn-wizard-prev" id="btnBackToStep2">
+ <i class="fa-solid fa-arrow-left"></i>
+ <span>Back</span>
+ </button>
+ <button type="button" class="btn-start-match-cta" id="btnFinalStartMatch">
+ <i class="fa-solid fa-play"></i>
+ <span>START MATCH</span>
+ </button>
+ </div>
+
+ </div>
+
+ </div>
+
+ </section>
+
+ <!-- =========================================
+ SCREEN 8 - LIVE SCORING / SCORECARD PAGE
+ ========================================== -->
+ <section class="app-screen live-scoring-screen" id="screen8">
+ 
+ <!-- LIVE TOP BAR -->
+ <header class="live-top-bar">
+ <div class="live-top-left">
+ <button id="liveScoreBackButton" type="button" class="back-icon-btn" title="Back to Home">
+ <i class="fa-solid fa-arrow-left"></i>
+ </button>
+ <div class="live-brand">
+ <img src="cric-yuva-logo.png" alt="Cric Yuva Logo" class="home-logo-img">
+ <div class="live-brand-title">
+ <span>CRIC</span> <span class="orange-text">YUVA</span>
+ </div>
+ </div>
+ </div>
+ <div class="live-top-center">
+ <span class="live-pulse-pill"><span class="pulse-dot"></span> LIVE SCORING</span>
+ </div>
+ <div class="live-top-actions">
+ <button type="button" class="top-action-btn" id="btnQuickUndo" title="Undo Last Ball">
+ <i class="fa-solid fa-rotate-left"></i>
+ </button>
+ <button type="button" class="top-action-btn" id="btnQuickEditScore" title="Edit Score">
+ <i class="fa-solid fa-pen-to-square"></i>
+ </button>
+ </div>
+ </header>
+
+ <!-- LIVE SCORE SCROLL CONTENT -->
+ <div class="live-score-scroll">
+
+ <!-- MATCH HERO SCOREBOARD CARD -->
+ <div class="live-match-hero-card">
+ <div class="hero-card-top">
+ <span class="tournament-tag" id="liveScoreTournamentTag">🏆 Cric Yuva Championship</span>
+ <span class="match-venue-tag" id="liveScoreVenueTag"><i class="fa-solid fa-location-dot"></i> Wankhede Ground</span>
+ </div>
+
+ <!-- 2nd INNINGS TARGET & SITUATION BANNER (SHOWN WHEN INNINGS 2) -->
+ <div class="target-situation-banner" id="liveTargetBanner" style="display:none;">
+ <div class="target-info">
+ <span class="target-lbl">TARGET</span>
+ <strong class="target-val" id="liveTargetRuns">0</strong>
+ </div>
+ <div class="target-req-desc" id="liveTargetEquation">
+ Need 0 runs in 0 balls • RRR: 0.00
+ </div>
+ </div>
+
+ <div class="hero-scoreboard-body">
+ <div class="batting-team-row">
+ <div class="team-title-wrap">
+ <div class="team-crest-mini" id="liveScoreBattingLogo">MY</div>
+ <div>
+ <h3 class="team-title" id="liveScoreBattingTeam">Mumbai Yuva XI</h3>
+ <span class="batting-status-pill" id="liveInningStatusPill">1st Inning • Batting</span>
+ </div>
+ </div>
+ <div class="team-score-huge">
+ <span class="runs-wickets" id="liveScoreRunsWickets">0/0</span>
+ <span class="overs-text" id="liveScoreOversText">(0.0 / 20 Ov)</span>
+ </div>
+ </div>
+
+ <div class="bowling-team-row">
+ <div class="team-title-wrap">
+ <div class="team-crest-mini opponent" id="liveScoreBowlingLogo">DS</div>
+ <div>
+ <h4 class="team-sub-title" id="liveScoreBowlingTeam">Delhi Strikers</h4>
+ <span class="bowling-status-pill">Bowling</span>
+ </div>
+ </div>
+ <div class="crr-stat-box">
+ <span class="crr-label">CRR</span>
+ <strong class="crr-value" id="liveScoreCrrValue">0.00</strong>
+ </div>
+ </div>
+ </div>
+
+ <!-- TOSS & MATCH STATUS BANNER -->
+ <div class="hero-toss-banner" id="liveScoreTossBanner">
+ <i class="fa-solid fa-coins"></i>
+ <span id="liveScoreTossBannerText">Mumbai Yuva XI won the toss and elected to bat.</span>
+ </div>
+ </div>
+
+ <!-- CURRENT CREASE SUMMARY (BATTERS AT CREASE) -->
+ <div class="crease-summary-card">
+ <div class="crease-card-header">
+ <span><i class="fa-solid fa-baseball-bat-ball"></i> BATTERS AT CREASE</span>
+ <button type="button" class="btn-mini-swap-strike" id="btnSwapStrikeTop" title="Swap Strike">
+ <i class="fa-solid fa-arrow-right-arrow-left"></i> Swap Strike
+ </button>
+ </div>
+ <div class="crease-table-wrap">
+ <table class="crease-table">
+ <thead>
+ <tr>
+ <th>Batter</th>
+ <th>R</th>
+ <th>B</th>
+ <th>4s</th>
+ <th>6s</th>
+ <th>SR</th>
+ </tr>
+ </thead>
+ <tbody id="liveScoreBattersTable">
+ <!-- Rendered via JS -->
+ </tbody>
+ </table>
+ </div>
+ </div>
+
+ <!-- CURRENT BOWLER SUMMARY CARD -->
+ <div class="crease-summary-card">
+ <div class="crease-card-header">
+ <span><i class="fa-solid fa-bullseye"></i> CURRENT BOWLER</span>
+ <button type="button" class="btn-mini-swap-strike" id="btnChangeBowlerTop" title="Change Bowler">
+ <i class="fa-solid fa-arrows-rotate"></i> Change Bowler
+ </button>
+ </div>
+ <div class="crease-table-wrap">
+ <table class="crease-table">
+ <thead>
+ <tr>
+ <th>Bowler</th>
+ <th>O</th>
+ <th>M</th>
+ <th>R</th>
+ <th>W</th>
+ <th>ECON</th>
+ </tr>
+ </thead>
+ <tbody id="liveScoreBowlerTable">
+ <!-- Rendered via JS -->
+ </tbody>
+ </table>
+ </div>
+ </div>
+
+ <!-- THIS OVER & RECENT DELIVERIES STRIP -->
+ <div class="this-over-strip-card">
+ <div class="this-over-header">
+ <div class="this-over-title">
+ <span>THIS OVER</span>
+ <span class="over-balls-count" id="liveCurrentOverBadge">Over 0.0</span>
+ </div>
+ <div class="extras-summary-pill" id="liveExtrasSummaryPill">
+ Extras: 0 (wd 0, nb 0, b 0, lb 0)
+ </div>
+ </div>
+ <div class="recent-balls-container" id="liveRecentBallsContainer">
+ <span class="empty-balls-text">Over starting...</span>
+ </div>
+ </div>
+
+ <!-- =========================================
+ SCORING CONTROL CENTER (KEYPAD & ACTIONS)
+ ========================================== -->
+ <div class="scoring-control-panel">
+ <div class="scoring-panel-header">
+ <span><i class="fa-solid fa-gamepad"></i> SCORING CONTROLS</span>
+ <span class="scoring-rules-hint">6 Legal Balls = 1 Over</span>
+ </div>
+
+ <!-- ROW 1: PRIMARY RUNS (0, 1, 2, 3, 4, 6, 5) -->
+ <div class="scoring-runs-grid">
+ <button type="button" class="btn-score-run dot-btn" id="btnScore0" data-run="0">
+ <span class="score-num">0</span>
+ <span class="score-sub">Dot</span>
+ </button>
+ <button type="button" class="btn-score-run run-btn" id="btnScore1" data-run="1">
+ <span class="score-num">1</span>
+ <span class="score-sub">Single</span>
+ </button>
+ <button type="button" class="btn-score-run run-btn" id="btnScore2" data-run="2">
+ <span class="score-num">2</span>
+ <span class="score-sub">Double</span>
+ </button>
+ <button type="button" class="btn-score-run run-btn" id="btnScore3" data-run="3">
+ <span class="score-num">3</span>
+ <span class="score-sub">Three</span>
+ </button>
+ <button type="button" class="btn-score-run four-btn" id="btnScore4" data-run="4">
+ <span class="score-num">4</span>
+ <span class="score-sub">FOUR 🏏</span>
+ </button>
+ <button type="button" class="btn-score-run six-btn" id="btnScore6" data-run="6">
+ <span class="score-num">6</span>
+ <span class="score-sub">SIX 🚀</span>
+ </button>
+ <button type="button" class="btn-score-run run-btn" id="btnScore5" data-run="5">
+ <span class="score-num">5</span>
+ <span class="score-sub">Five</span>
+ </button>
+ </div>
+
+ <!-- ROW 2: DISMISSAL & EXTRAS -->
+ <div class="scoring-extras-grid">
+ <button type="button" class="btn-score-extra out-btn" id="btnScoreOut">
+ <i class="fa-solid fa-ban"></i>
+ <span>OUT / WKT</span>
+ </button>
+ <button type="button" class="btn-score-extra wide-btn" id="btnScoreWide">
+ <i class="fa-solid fa-arrows-left-right"></i>
+ <span>WIDE</span>
+ </button>
+ <button type="button" class="btn-score-extra noball-btn" id="btnScoreNoBall">
+ <i class="fa-solid fa-triangle-exclamation"></i>
+ <span>NO BALL</span>
+ </button>
+ <button type="button" class="btn-score-extra bye-btn" id="btnScoreBye">
+ <span>BYE</span>
+ </button>
+ <button type="button" class="btn-score-extra legbye-btn" id="btnScoreLegBye">
+ <span>LEG BYE</span>
+ </button>
+ <button type="button" class="btn-score-extra penalty-btn" id="btnScorePenalty">
+ <span>PENALTY</span>
+ </button>
+ </div>
+
+ <!-- ROW 3: SCORER TOOLBAR (UNDO, EDIT, SWAP STRIKE, CHANGE BOWLER) -->
+ <div class="scoring-toolbar-grid">
+ <button type="button" class="btn-scorer-tool" id="btnScorerUndo">
+ <i class="fa-solid fa-rotate-left"></i>
+ <span>UNDO</span>
+ </button>
+ <button type="button" class="btn-scorer-tool" id="btnScorerEditScore">
+ <i class="fa-solid fa-pen-to-square"></i>
+ <span>EDIT SCORE</span>
+ </button>
+ <button type="button" class="btn-scorer-tool" id="btnScorerSwapStrike">
+ <i class="fa-solid fa-arrow-right-arrow-left"></i>
+ <span>SWAP STRIKE</span>
+ </button>
+ <button type="button" class="btn-scorer-tool" id="btnScorerChangeBowler">
+ <i class="fa-solid fa-bullseye"></i>
+ <span>CHANGE BOWLER</span>
+ </button>
+ </div>
+ </div>
+
+ <!-- MATCH TABS (COMMENTARY, SCORECARD, SQUADS) -->
+ <div class="match-details-tabs-container">
+ <div class="match-tabs-header">
+ <button type="button" class="match-tab-btn active" id="tabLiveCommentary">
+ <i class="fa-solid fa-microphone-lines"></i> Commentary
+ </button>
+ <button type="button" class="match-tab-btn" id="tabLiveScorecard">
+ <i class="fa-solid fa-table-list"></i> Scorecard
+ </button>
+ <button type="button" class="match-tab-btn" id="tabLiveSquads">
+ <i class="fa-solid fa-users"></i> Squads
+ </button>
+ </div>
+
+ <!-- TAB CONTENT 1: BALL-BY-BALL COMMENTARY -->
+ <div class="match-tab-pane active" id="paneLiveCommentary">
+ <div class="commentary-feed-list" id="liveCommentaryList">
+ <!-- Rendered by JS -->
+ </div>
+ </div>
+
+ <!-- TAB CONTENT 2: FULL SCORECARD -->
+ <div class="match-tab-pane" id="paneLiveScorecard" style="display:none;">
+ <div class="full-scorecard-render" id="liveFullScorecardContainer">
+ <!-- Rendered by JS -->
+ </div>
+ </div>
+
+ <!-- TAB CONTENT 3: PLAYING SQUADS -->
+ <div class="match-tab-pane" id="paneLiveSquads" style="display:none;">
+ <div class="squads-dual-grid">
+ <div class="squad-side-box">
+ <h5 id="liveSummaryTeamAName">Team A (11)</h5>
+ <ul id="liveSummaryTeamAPlayers" class="mini-players-ul"></ul>
+ </div>
+ <div class="squad-side-box">
+ <h5 id="liveSummaryTeamBName">Team B (11)</h5>
+ <ul id="liveSummaryTeamBPlayers" class="mini-players-ul"></ul>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <!-- LIVE SCREEN QUICK NAV BUTTONS -->
+ <div class="live-screen-footer-actions">
+ <button type="button" class="btn-live-footer" id="btnLiveBackHome">
+ <i class="fa-solid fa-house"></i> Home Page
+ </button>
+ <button type="button" class="btn-live-footer" id="btnLiveViewTeam">
+ <i class="fa-solid fa-users"></i> View My Team
+ </button>
+ <button type="button" class="btn-live-footer orange-btn" id="btnLiveEditSetup">
+ <i class="fa-solid fa-gear"></i> Match Setup
+ </button>
+ </div>
+
+ </div>
+
+  </section>
+
+  <!-- =========================================
+       POPUP MODAL: BALL DIRECTION (ROUND GREEN GROUND)
+  ========================================== -->
+  <!-- =========================================
+       SCREEN 9 - MATCH HISTORY SCREEN
+  ========================================== -->
+  <section class="app-screen match-history-screen" id="screen9">
+    <!-- TOP BAR -->
+    <header class="history-top-bar">
+      <div class="history-top-left">
+        <button id="historyBackButton" type="button" class="back-icon-btn" title="Back to Home">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <div class="history-brand">
+          <img src="cric-yuva-logo.png" alt="Cric Yuva Logo" class="home-logo-img">
+          <div class="history-brand-title">
+            <span>CRIC</span> <span class="orange-text">YUVA</span>
+          </div>
+        </div>
+      </div>
+      <div class="history-top-center">
+        <h2 class="history-page-title">MATCH HISTORY</h2>
+      </div>
+      <div class="history-top-actions">
+        <button type="button" class="top-action-btn danger-hover" id="btnClearAllHistoryBtn" title="Clear All History">
+          <i class="fa-solid fa-trash-can"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="history-content-scroll">
+      <!-- SEARCH & FILTER BAR -->
+      <div class="history-controls-card">
+        <!-- SEARCH INPUT -->
+        <div class="history-search-input-wrap">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="historySearchInput" placeholder="Search by team, tournament, or venue..." class="history-search-field">
+          <button type="button" id="historyClearSearchBtn" class="search-clear-btn" style="display:none;">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- FILTER CHIPS & SORT -->
+        <div class="history-filter-chips-row">
+          <div class="filter-chips-group">
+            <button type="button" class="history-filter-chip active" data-filter="all">All (<span id="historyCountAll">0</span>)</button>
+            <button type="button" class="history-filter-chip" data-filter="won">Won (<span id="historyCountWon">0</span>)</button>
+            <button type="button" class="history-filter-chip" data-filter="lost">Lost (<span id="historyCountLost">0</span>)</button>
+            <button type="button" class="history-filter-chip" data-filter="tied">Tied (<span id="historyCountTied">0</span>)</button>
+          </div>
+
+          <div class="history-sort-select-wrap">
+            <i class="fa-solid fa-arrow-down-wide-short sort-icon"></i>
+            <select id="historySortSelect" class="history-sort-select">
+              <option value="newest">Newest First</option>
+              <option value="oldest">Oldest First</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- MATCH HISTORY CARDS CONTAINER -->
+      <div class="history-cards-container" id="historyCardsList">
+        <!-- DYNAMICALLY POPULATED -->
+      </div>
+
+      <!-- EMPTY STATE -->
+      <div class="history-empty-state" id="historyEmptyState" style="display:none;">
+        <div class="empty-state-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+        <h3>No Match History Yet</h3>
+        <p>Completed matches and full scorecards will automatically appear here once finished or saved.</p>
+        <div class="empty-state-actions">
+          <button type="button" class="btn-modal-submit" id="btnEmptyStateStartMatch">
+            <i class="fa-solid fa-plus"></i> Start a Match
+          </button>
+          <button type="button" class="btn-modal-submit secondary-btn" id="btnEmptyStateGoHome">
+            <i class="fa-solid fa-house"></i> Return to Home
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM NAVIGATION BAR FOR SCREEN 9 -->
+    <nav class="home-bottom-nav">
+      <button type="button" class="nav-item" id="navHomeFromHistory">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+      </button>
+      <button type="button" class="nav-item active" id="navMatchesFromHistory">
+        <i class="fa-solid fa-baseball-bat-ball"></i>
+        <span>Matches</span>
+      </button>
+      <div class="nav-center-plus-wrapper">
+        <button type="button" class="center-plus-button" id="centerPlusBtnHistory" title="Quick Actions">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+      </div>
+      <button type="button" class="nav-item" id="navUpdatesFromHistory">
+        <i class="fa-solid fa-newspaper"></i>
+        <span>Updates</span>
+      </button>
+      <button type="button" class="nav-item" id="navMenuFromHistory">
+        <i class="fa-solid fa-bars"></i>
+        <span>Menu</span>
+      </button>
+    </nav>
+  </section>
+
+  <!-- =========================================
+       SCREEN 10 - PLAYER STATISTICS & LEADERBOARD SCREEN
+  ========================================== -->
+  <section class="app-screen player-stats-screen" id="screen10">
+    <!-- TOP BAR -->
+    <header class="stats-top-bar">
+      <div class="stats-top-left">
+        <button id="statsBackButton" type="button" class="back-icon-btn" title="Back">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <div class="stats-brand">
+          <img src="cric-yuva-logo.png" alt="Cric Yuva Logo" class="home-logo-img">
+          <div class="stats-brand-title">
+            <span>CRIC</span> <span class="orange-text">YUVA</span>
+          </div>
+        </div>
+      </div>
+      <div class="stats-top-center">
+        <h2 class="stats-page-title">PLAYER STATS</h2>
+      </div>
+      <div class="stats-top-actions">
+        <button type="button" class="top-action-btn" id="btnRefreshStats" title="Refresh Statistics">
+          <i class="fa-solid fa-arrows-rotate"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="stats-content-scroll">
+      <!-- CONTROLS & FILTER CARD -->
+      <div class="stats-controls-card">
+        <!-- SEARCH INPUT -->
+        <div class="stats-search-input-wrap">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="statsSearchInput" placeholder="Search player or team name..." class="stats-search-field">
+          <button type="button" id="statsClearSearchBtn" class="search-clear-btn" style="display:none;">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- SCOPE FILTERS (All Time, Tournament, Recent Matches) -->
+        <div class="stats-scope-filters-row">
+          <div class="scope-chips-group">
+            <button type="button" class="stats-scope-chip active" data-scope="all">All Time</button>
+            <button type="button" class="stats-scope-chip" data-scope="recent">Recent (Last 5)</button>
+          </div>
+
+          <div class="stats-tourney-select-wrap">
+            <i class="fa-solid fa-trophy tourney-icon"></i>
+            <select id="statsTournamentSelect" class="stats-tourney-select">
+              <option value="all">All Tournaments</option>
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+        </div>
+
+        <!-- CATEGORY NAVIGATION TABS -->
+        <div class="stats-category-nav">
+          <button type="button" class="stats-cat-tab active" data-cat="rankings">
+            <i class="fa-solid fa-crown"></i> <span>Rankings</span>
+          </button>
+          <button type="button" class="stats-cat-tab" data-cat="batting">
+            <i class="fa-solid fa-baseball-bat-ball"></i> <span>Batting</span>
+          </button>
+          <button type="button" class="stats-cat-tab" data-cat="bowling">
+            <i class="fa-solid fa-bullseye"></i> <span>Bowling</span>
+          </button>
+          <button type="button" class="stats-cat-tab" data-cat="fielding">
+            <i class="fa-solid fa-hands"></i> <span>Fielding</span>
+          </button>
+          <button type="button" class="stats-cat-tab" data-cat="directory">
+            <i class="fa-solid fa-users"></i> <span>Players</span>
+          </button>
+        </div>
+
+        <!-- DYNAMIC SORT ROW -->
+        <div class="stats-sort-bar" id="statsSortBar">
+          <span class="stats-sort-label"><i class="fa-solid fa-arrow-down-wide-short"></i> Sort by:</span>
+          <select id="statsSortSelect" class="stats-sort-dropdown">
+            <!-- Populated per active category -->
+          </select>
+        </div>
+      </div>
+
+      <!-- PANE 1: RANKINGS & LEADERBOARDS -->
+      <div class="stats-pane active" id="statsPaneRankings">
+        <!-- ORANGE CAP / TOP RUN SCORERS -->
+        <div class="leaderboard-section-card">
+          <div class="leaderboard-section-header orange-cap-header">
+            <div class="cap-title-group">
+              <span class="cap-badge-icon orange-cap-icon"><i class="fa-solid fa-crown"></i></span>
+              <div>
+                <h3 class="cap-title">ORANGE CAP • TOP RUN SCORERS</h3>
+                <p class="cap-subtitle">Leading run makers across all matches</p>
+              </div>
+            </div>
+            <span class="cap-tag">Most Runs</span>
+          </div>
+
+          <!-- TOP 3 PODIUM / HERO -->
+          <div class="podium-container" id="battingPodiumContainer">
+            <!-- Dynamically populated -->
+          </div>
+
+          <!-- REMAINING RANKINGS LIST -->
+          <div class="rankings-mini-list" id="battingRankingsList">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+
+        <!-- PURPLE CAP / TOP WICKET TAKERS -->
+        <div class="leaderboard-section-card">
+          <div class="leaderboard-section-header purple-cap-header">
+            <div class="cap-title-group">
+              <span class="cap-badge-icon purple-cap-icon"><i class="fa-solid fa-bolt"></i></span>
+              <div>
+                <h3 class="cap-title">PURPLE CAP • TOP WICKET TAKERS</h3>
+                <p class="cap-subtitle">Leading bowling strike leaders</p>
+              </div>
+            </div>
+            <span class="cap-tag purple-tag">Most Wickets</span>
+          </div>
+
+          <!-- TOP 3 BOWLING PODIUM -->
+          <div class="podium-container" id="bowlingPodiumContainer">
+            <!-- Dynamically populated -->
+          </div>
+
+          <!-- REMAINING BOWLING RANKINGS LIST -->
+          <div class="rankings-mini-list" id="bowlingRankingsList">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+
+        <!-- SPECIALIZED LEADERBOARDS GRID (Sixes, Fours, Avg, Economy) -->
+        <div class="specialized-stats-grid">
+          <!-- MOST SIXES -->
+          <div class="special-leaderboard-card">
+            <div class="special-card-header">
+              <h4><i class="fa-solid fa-fire text-orange"></i> Most Sixes</h4>
+              <span class="special-stat-metric">6s Hit</span>
+            </div>
+            <div class="special-card-list" id="mostSixesList">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- MOST FOURS -->
+          <div class="special-leaderboard-card">
+            <div class="special-card-header">
+              <h4><i class="fa-solid fa-angles-right text-orange"></i> Most Fours</h4>
+              <span class="special-stat-metric">4s Hit</span>
+            </div>
+            <div class="special-card-list" id="mostFoursList">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- BEST BATTING AVERAGE -->
+          <div class="special-leaderboard-card">
+            <div class="special-card-header">
+              <h4><i class="fa-solid fa-chart-line text-orange"></i> Best Average</h4>
+              <span class="special-stat-metric">Bat Avg</span>
+            </div>
+            <div class="special-card-list" id="bestAvgList">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- BEST BOWLING ECONOMY -->
+          <div class="special-leaderboard-card">
+            <div class="special-card-header">
+              <h4><i class="fa-solid fa-gauge-high text-orange"></i> Best Economy</h4>
+              <span class="special-stat-metric">Econ</span>
+            </div>
+            <div class="special-card-list" id="bestEconList">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANE 2: BATTING STATS TABLE & CARDS -->
+      <div class="stats-pane" id="statsPaneBatting" style="display:none;">
+        <div class="stats-table-card">
+          <div class="stats-table-header-info">
+            <span class="table-title"><i class="fa-solid fa-baseball-bat-ball text-orange"></i> Full Batting Statistics</span>
+            <span class="table-count" id="battingPlayersCount">0 Players</span>
+          </div>
+          <div class="stats-table-responsive-wrapper">
+            <table class="stats-datatable" id="battingDataTable">
+              <thead>
+                <tr>
+                  <th class="sticky-col">Player</th>
+                  <th>Team</th>
+                  <th>Mat</th>
+                  <th>Inns</th>
+                  <th>Runs</th>
+                  <th>HS</th>
+                  <th>BF</th>
+                  <th>4s</th>
+                  <th>6s</th>
+                  <th>Avg</th>
+                  <th>SR</th>
+                  <th>Ducks</th>
+                </tr>
+              </thead>
+              <tbody id="battingTableBody">
+                <!-- Dynamically Populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANE 3: BOWLING STATS TABLE & CARDS -->
+      <div class="stats-pane" id="statsPaneBowling" style="display:none;">
+        <div class="stats-table-card">
+          <div class="stats-table-header-info">
+            <span class="table-title"><i class="fa-solid fa-bullseye text-orange"></i> Full Bowling Statistics</span>
+            <span class="table-count" id="bowlingPlayersCount">0 Players</span>
+          </div>
+          <div class="stats-table-responsive-wrapper">
+            <table class="stats-datatable" id="bowlingDataTable">
+              <thead>
+                <tr>
+                  <th class="sticky-col">Player</th>
+                  <th>Team</th>
+                  <th>Mat</th>
+                  <th>Overs</th>
+                  <th>M</th>
+                  <th>Runs</th>
+                  <th>Wkts</th>
+                  <th>BBI</th>
+                  <th>Econ</th>
+                  <th>Avg</th>
+                </tr>
+              </thead>
+              <tbody id="bowlingTableBody">
+                <!-- Dynamically Populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANE 4: FIELDING STATS TABLE & CARDS -->
+      <div class="stats-pane" id="statsPaneFielding" style="display:none;">
+        <div class="stats-table-card">
+          <div class="stats-table-header-info">
+            <span class="table-title"><i class="fa-solid fa-hands text-orange"></i> Full Fielding Statistics</span>
+            <span class="table-count" id="fieldingPlayersCount">0 Players</span>
+          </div>
+          <div class="stats-table-responsive-wrapper">
+            <table class="stats-datatable" id="fieldingDataTable">
+              <thead>
+                <tr>
+                  <th class="sticky-col">Player</th>
+                  <th>Team</th>
+                  <th>Mat</th>
+                  <th>Catches</th>
+                  <th>Run Outs</th>
+                  <th>Stumpings</th>
+                  <th>Total Dismissals</th>
+                </tr>
+              </thead>
+              <tbody id="fieldingTableBody">
+                <!-- Dynamically Populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANE 5: PLAYERS DIRECTORY -->
+      <div class="stats-pane" id="statsPaneDirectory" style="display:none;">
+        <div class="players-directory-grid" id="playersDirectoryGrid">
+          <!-- Dynamically Populated Player Cards -->
+        </div>
+      </div>
+
+      <!-- EMPTY STATE -->
+      <div class="stats-empty-state" id="statsEmptyState" style="display:none;">
+        <div class="empty-state-icon"><i class="fa-solid fa-chart-pie"></i></div>
+        <h3>No Player Statistics Found</h3>
+        <p>No statistics match your current search or filter criteria. Complete matches to build career records.</p>
+        <button type="button" class="btn-modal-submit" id="btnStatsResetFilters">
+          <i class="fa-solid fa-filter-circle-xmark"></i> Reset Filters
+        </button>
+      </div>
+    </div>
+
+    <!-- BOTTOM NAVIGATION BAR FOR SCREEN 10 -->
+    <nav class="home-bottom-nav">
+      <button type="button" class="nav-item" id="navHomeFromStats">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+      </button>
+      <button type="button" class="nav-item" id="navMatchesFromStats">
+        <i class="fa-solid fa-baseball-bat-ball"></i>
+        <span>Matches</span>
+      </button>
+      <div class="nav-center-plus-wrapper">
+        <button type="button" class="center-plus-button" id="centerPlusBtnStats" title="Quick Actions">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+      </div>
+      <button type="button" class="nav-item active" id="navStatsFromStats">
+        <i class="fa-solid fa-chart-column"></i>
+        <span>Stats</span>
+      </button>
+      <button type="button" class="nav-item" id="navMenuFromStats">
+        <i class="fa-solid fa-bars"></i>
+        <span>Menu</span>
+      </button>
+    </nav>
+  </section>
+
+  <!-- =========================================
+       SCREEN 11 - TOURNAMENT MANAGEMENT SCREEN
+  ========================================== -->
+  <section class="app-screen tournament-screen" id="screen11">
+    <!-- VIEW 1: TOURNAMENTS LIST & HUB -->
+    <div id="tournamentsListView" class="tourney-view-wrapper">
+      <!-- TOP BAR -->
+      <header class="tourney-top-bar">
+        <div class="tourney-top-left">
+          <button id="tourneyBackButton" type="button" class="back-icon-btn" title="Back to Home">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <div class="tourney-brand">
+            <img src="cric-yuva-logo.png" alt="Cric Yuva Logo" class="home-logo-img">
+            <div class="tourney-brand-title">
+              <span>CRIC</span> <span class="orange-text">YUVA</span>
+            </div>
+          </div>
+        </div>
+        <div class="tourney-top-center">
+          <h2 class="tourney-page-title">TOURNAMENTS</h2>
+        </div>
+        <div class="tourney-top-actions">
+          <button type="button" class="top-action-btn orange-btn-sm" id="btnTopCreateTourney" title="Create New Tournament">
+            <i class="fa-solid fa-plus"></i> <span class="hide-on-mobile">Create</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="tourney-content-scroll">
+        <!-- QUICK STATS BANNER -->
+        <div class="tourney-summary-strip">
+          <div class="tourney-metric-box">
+            <span class="tmb-num orange-text" id="tourneyCountActive">0</span>
+            <span class="tmb-lbl">Active Cups</span>
+          </div>
+          <div class="tourney-metric-box">
+            <span class="tmb-num" id="tourneyCountTotal">0</span>
+            <span class="tmb-lbl">Total Tourneys</span>
+          </div>
+          <div class="tourney-metric-box">
+            <span class="tmb-num text-gold" id="tourneyMatchesTotal">0</span>
+            <span class="tmb-lbl">Total Matches</span>
+          </div>
+        </div>
+
+        <!-- SEARCH & FILTER BAR -->
+        <div class="tourney-controls-card">
+          <!-- SEARCH INPUT -->
+          <div class="tourney-search-wrap">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" id="tourneySearchInput" placeholder="Search tournament, format, or venue..." class="tourney-search-field">
+            <button type="button" id="tourneyClearSearchBtn" class="search-clear-btn" style="display:none;">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <!-- FORMAT & STATUS FILTER CHIPS -->
+          <div class="tourney-filter-chips-row">
+            <div class="filter-chips-group" id="tourneyStatusFilterGroup">
+              <button type="button" class="tourney-filter-chip active" data-tstatus="all">All (<span id="tCountAll">0</span>)</button>
+              <button type="button" class="tourney-filter-chip" data-tstatus="ONGOING">Ongoing (<span id="tCountOngoing">0</span>)</button>
+              <button type="button" class="tourney-filter-chip" data-tstatus="UPCOMING">Upcoming (<span id="tCountUpcoming">0</span>)</button>
+              <button type="button" class="tourney-filter-chip" data-tstatus="COMPLETED">Finished (<span id="tCountCompleted">0</span>)</button>
+            </div>
+
+            <div class="tourney-format-select-wrap">
+              <i class="fa-solid fa-sitemap tourney-icon"></i>
+              <select id="tourneyFormatFilterSelect" class="tourney-format-select">
+                <option value="all">All Formats</option>
+                <option value="League + Playoffs">League + Playoffs</option>
+                <option value="Group Stage">Group Stage</option>
+                <option value="League">League</option>
+                <option value="Knockout">Knockout</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- TOURNAMENTS CARDS GRID -->
+        <div class="tournaments-cards-grid" id="tournamentsListContainer">
+          <!-- Populated dynamically with tournament cards -->
+        </div>
+
+        <!-- EMPTY STATE -->
+        <div class="tourney-empty-state" id="tourneyListEmptyState" style="display:none;">
+          <div class="empty-state-icon"><i class="fa-solid fa-trophy"></i></div>
+          <h3>No Tournaments Found</h3>
+          <p>Create your premier cricket league, knockout cup, or group championship with automated fixtures and points table.</p>
+          <button type="button" class="btn-modal-submit" id="btnEmptyCreateTourney">
+            <i class="fa-solid fa-plus"></i> CREATE FIRST TOURNAMENT
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIEW 2: TOURNAMENT DETAILS PAGE -->
+    <div id="tournamentDetailView" class="tourney-view-wrapper" style="display:none;">
+      <!-- TOP BAR -->
+      <header class="tourney-top-bar">
+        <div class="tourney-top-left">
+          <button id="tourneyDetailBackBtn" type="button" class="back-icon-btn" title="Back to Tournaments">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <div class="tourney-brand">
+            <div class="tourney-brand-title">
+              <span id="tDetailHeaderName">Tournament Details</span>
+            </div>
+          </div>
+        </div>
+        <div class="tourney-top-actions">
+          <button type="button" class="top-action-btn" id="btnTourneyShare" title="Share Tournament">
+            <i class="fa-solid fa-share-nodes"></i>
+          </button>
+          <button type="button" class="top-action-btn danger-hover" id="btnTourneyDelete" title="Delete Tournament">
+            <i class="fa-solid fa-trash-can"></i>
+          </button>
+        </div>
+      </header>
+
+      <div class="tourney-detail-scroll">
+        <!-- TOURNAMENT HERO BANNER -->
+        <div class="tourney-hero-card" id="tourneyHeroCard">
+          <div class="hero-header-row">
+            <div class="tourney-logo-badge" id="tHeroLogo">🏆</div>
+            <div class="tourney-hero-title-area">
+              <div class="tourney-format-tag-row">
+                <span class="tourney-format-pill" id="tHeroFormat">League + Playoffs</span>
+                <span class="tourney-status-pill" id="tHeroStatus">ONGOING</span>
+              </div>
+              <h2 class="tourney-hero-name" id="tHeroName">Yuva Premier Cup 2026</h2>
+              <div class="tourney-meta-row">
+                <span><i class="fa-solid fa-calendar-days text-orange"></i> <span id="tHeroDates">Aug 15 - Sep 10, 2026</span></span>
+                <span><i class="fa-solid fa-stopwatch text-orange"></i> <span id="tHeroOvers">20 Overs</span></span>
+                <span><i class="fa-solid fa-location-dot text-orange"></i> <span id="tHeroVenues">3 Grounds</span></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- WINNER CELEBRATION BANNER (IF COMPLETED) -->
+          <div class="tourney-winner-banner" id="tHeroWinnerBanner" style="display:none;">
+            <div class="winner-trophy-icon">🏆</div>
+            <div class="winner-text-wrap">
+              <span class="winner-label">TOURNAMENT CHAMPIONS</span>
+              <h3 class="winner-team-name" id="tHeroWinnerName">Mumbai Yuva XI</h3>
+              <p class="winner-sub" id="tHeroRunnerUpName">Runner-Up: Delhi Strikers</p>
+            </div>
+          </div>
+
+          <!-- TOURNAMENT PROGRESS BAR -->
+          <div class="tourney-progress-wrapper">
+            <div class="tourney-progress-labels">
+              <span id="tHeroProgressLabel">Matches: 8 / 15 Completed</span>
+              <span id="tHeroProgressPercent">53%</span>
+            </div>
+            <div class="tourney-progress-track">
+              <div class="tourney-progress-bar" id="tHeroProgressBar" style="width: 53%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7 TABS NAVIGATION BAR -->
+        <div class="tourney-tabs-nav">
+          <button type="button" class="t-nav-tab active" data-ttab="overview">
+            <i class="fa-solid fa-house-chimney"></i> <span>Overview</span>
+          </button>
+          <button type="button" class="t-nav-tab" data-ttab="teams">
+            <i class="fa-solid fa-users"></i> <span>Teams (<span id="tTabTeamsCount">0</span>)</span>
+          </button>
+          <button type="button" class="t-nav-tab" data-ttab="fixtures">
+            <i class="fa-solid fa-calendar-check"></i> <span>Fixtures</span>
+          </button>
+          <button type="button" class="t-nav-tab" data-ttab="points">
+            <i class="fa-solid fa-table"></i> <span>Points Table</span>
+          </button>
+          <button type="button" class="t-nav-tab" data-ttab="stats">
+            <i class="fa-solid fa-chart-line"></i> <span>Statistics</span>
+          </button>
+          <button type="button" class="t-nav-tab" data-ttab="rules">
+            <i class="fa-solid fa-scale-balanced"></i> <span>Rules</span>
+          </button>
+          <button type="button" class="t-nav-tab" data-ttab="results">
+            <i class="fa-solid fa-award"></i> <span>Results</span>
+          </button>
+        </div>
+
+        <!-- TAB 1: OVERVIEW -->
+        <div class="tourney-tab-pane active" id="tPaneOverview">
+          <!-- TOURNAMENT KEY OVERVIEW METRICS CARD -->
+          <div class="tourney-overview-dashboard-card" id="tOverviewDashboardCard">
+            <div class="t-overview-header-row">
+              <div class="t-overview-badge-logo" id="tOverviewLogo">🏆</div>
+              <div class="t-overview-main-info">
+                <div class="t-overview-tags-wrap">
+                  <span class="tourney-status-pill status-ONGOING" id="tOverviewStatus">ONGOING</span>
+                  <span class="tourney-format-pill" id="tOverviewFormat">League + Playoffs</span>
+                </div>
+                <h3 class="t-overview-title" id="tOverviewName">Tournament Overview</h3>
+              </div>
+            </div>
+
+            <!-- KEY NUMERICAL METRICS GRID -->
+            <div class="t-overview-metrics-grid">
+              <div class="t-overview-metric-cell">
+                <div class="t-metric-icon"><i class="fa-solid fa-shield-halved text-orange"></i></div>
+                <div class="t-metric-content">
+                  <span class="t-metric-val" id="tOverviewTotalTeams">0</span>
+                  <span class="t-metric-lbl">Total Teams</span>
+                </div>
+              </div>
+
+              <div class="t-overview-metric-cell">
+                <div class="t-metric-icon"><i class="fa-solid fa-users text-orange"></i></div>
+                <div class="t-metric-content">
+                  <span class="t-metric-val" id="tOverviewTotalPlayers">0</span>
+                  <span class="t-metric-lbl">Total Players</span>
+                </div>
+              </div>
+
+              <div class="t-overview-metric-cell">
+                <div class="t-metric-icon"><i class="fa-solid fa-sitemap text-orange"></i></div>
+                <div class="t-metric-content">
+                  <span class="t-metric-val" id="tOverviewFormatLabel">League</span>
+                  <span class="t-metric-lbl">Format</span>
+                </div>
+              </div>
+
+              <div class="t-overview-metric-cell">
+                <div class="t-metric-icon"><i class="fa-solid fa-calendar-check text-orange"></i></div>
+                <div class="t-metric-content">
+                  <span class="t-metric-val" id="tOverviewTotalMatches">0</span>
+                  <span class="t-metric-lbl">Total Matches</span>
+                </div>
+              </div>
+
+              <div class="t-overview-metric-cell">
+                <div class="t-metric-icon"><i class="fa-solid fa-circle-check text-green"></i></div>
+                <div class="t-metric-content">
+                  <span class="t-metric-val" id="tOverviewCompletedMatches">0</span>
+                  <span class="t-metric-lbl">Completed</span>
+                </div>
+              </div>
+
+              <div class="t-overview-metric-cell">
+                <div class="t-metric-icon"><i class="fa-solid fa-clock text-blue"></i></div>
+                <div class="t-metric-content">
+                  <span class="t-metric-val" id="tOverviewUpcomingMatches">0</span>
+                  <span class="t-metric-lbl">Upcoming</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- NEXT / LIVE MATCH SPOTLIGHT -->
+          <div class="tourney-spotlight-card" id="tSpotlightMatchCard">
+            <!-- Dynamically populated -->
+          </div>
+
+          <!-- OVERVIEW STATS CARDS -->
+          <div class="tourney-stats-summary-grid">
+            <div class="t-stat-card">
+              <div class="t-stat-icon orange"><i class="fa-solid fa-baseball-bat-ball"></i></div>
+              <div class="t-stat-val" id="tOverviewTotalRuns">0</div>
+              <div class="t-stat-lbl">Total Runs Scored</div>
+            </div>
+            <div class="t-stat-card">
+              <div class="t-stat-icon purple"><i class="fa-solid fa-bullseye"></i></div>
+              <div class="t-stat-val" id="tOverviewTotalWkts">0</div>
+              <div class="t-stat-lbl">Total Wickets Taken</div>
+            </div>
+            <div class="t-stat-card">
+              <div class="t-stat-icon gold"><i class="fa-solid fa-crown"></i></div>
+              <div class="t-stat-val" id="tOverviewTopScorer">-</div>
+              <div class="t-stat-lbl">Leading Run Scorer</div>
+            </div>
+            <div class="t-stat-card">
+              <div class="t-stat-icon blue"><i class="fa-solid fa-bolt"></i></div>
+              <div class="t-stat-val" id="tOverviewTopBowler">-</div>
+              <div class="t-stat-lbl">Leading Wicket Taker</div>
+            </div>
+          </div>
+
+          <!-- TOP STANDINGS SNIPPET -->
+          <div class="tourney-overview-section">
+            <div class="t-section-header">
+              <h4><i class="fa-solid fa-table text-orange"></i> Standings Preview</h4>
+              <button type="button" class="text-link-btn" id="btnOverviewViewFullTable">View Full Table <i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+            <div class="table-card" id="tOverviewStandingsPreview">
+              <!-- Dynamically populated mini points table -->
+            </div>
+          </div>
+
+          <!-- RECENT COMPLETED & UPCOMING SCHEDULE ROW -->
+          <div class="tourney-overview-section">
+            <div class="t-section-header">
+              <h4><i class="fa-solid fa-calendar-days text-orange"></i> Recent & Upcoming Matches</h4>
+              <button type="button" class="text-link-btn" id="btnOverviewViewAllFixtures">View All Fixtures <i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+            <div class="overview-fixtures-list" id="tOverviewFixturesPreview">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: TEAMS MANAGEMENT -->
+        <div class="tourney-tab-pane" id="tPaneTeams" style="display:none;">
+          <div class="tourney-teams-header">
+            <div class="teams-count-text">
+              <strong id="tTeamsTotalHeader">8 Teams</strong> Participating
+            </div>
+            <div class="tourney-teams-actions" style="display:flex; align-items:center; gap:8px;">
+              <button type="button" class="btn-modal-submit secondary-btn-sm" id="btnCreateTourneyGroup">
+                <i class="fa-solid fa-layer-group text-orange"></i> Create Group
+              </button>
+              <button type="button" class="btn-modal-submit orange-btn-sm" id="btnAddTeamToTourneyBtn">
+                <i class="fa-solid fa-user-plus"></i> Add Team
+              </button>
+            </div>
+          </div>
+
+          <!-- GROUPS VIEW / GROUP MANAGEMENT -->
+          <div class="tourney-groups-section-container" id="tGroupStageTeamsContainer" style="display:none;">
+            <!-- Group cards populated dynamically -->
+          </div>
+
+          <!-- ALL REGISTERED TEAMS GRID -->
+          <div class="tourney-all-teams-wrapper">
+            <div class="t-section-header" style="margin-top:16px; margin-bottom:10px; display:flex; justify-content:space-between; align-items:center;">
+              <h4 style="margin:0;"><i class="fa-solid fa-shield-halved text-orange"></i> Registered Tournament Teams</h4>
+              <span style="font-size:11px; color:#888888;" id="tRegisteredTeamsSubcount">All participating squads</span>
+            </div>
+            <div class="tourney-teams-grid" id="tTeamsListGrid">
+              <!-- Dynamically populated team cards -->
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: FIXTURES & SCHEDULE -->
+        <div class="tourney-tab-pane" id="tPaneFixtures" style="display:none;">
+          <!-- FIXTURE CONTROLS & STATUS FILTER -->
+          <div class="fixtures-filter-bar">
+            <div class="filter-chips-group" id="tFixtureStatusFilterGroup">
+              <button type="button" class="history-filter-chip active" data-fstatus="all">All (<span id="tFixCountAll">0</span>)</button>
+              <button type="button" class="history-filter-chip" data-fstatus="UPCOMING">Upcoming (<span id="tFixCountUpcoming">0</span>)</button>
+              <button type="button" class="history-filter-chip" data-fstatus="LIVE">Live (<span id="tFixCountLive">0</span>)</button>
+              <button type="button" class="history-filter-chip" data-fstatus="COMPLETED">Completed (<span id="tFixCountCompleted">0</span>)</button>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn-group-header-action add-team" id="btnOpenCreateFixtureModal">
+                <i class="fa-solid fa-calendar-plus"></i> Add Fixture
+              </button>
+              <button type="button" class="btn-modal-submit secondary-btn-sm" id="btnRegenerateSchedule">
+                <i class="fa-solid fa-arrows-rotate"></i> Auto-Schedule
+              </button>
+            </div>
+          </div>
+
+          <!-- GROUP TABS FOR FIXTURES (SHOWN WHEN TOURNAMENT HAS GROUPS) -->
+          <div class="points-group-tabs-row" id="tFixturesGroupTabsRow" style="display:none; margin-top:10px; margin-bottom:4px;">
+            <button type="button" class="p-group-tab active" data-fxgroup="all">All Groups</button>
+            <!-- Populated dynamically -->
+          </div>
+
+          <!-- FIXTURES LIST -->
+          <div class="tourney-fixtures-timeline" id="tFixturesTimelineContainer">
+            <!-- Dynamically populated fixtures -->
+          </div>
+        </div>
+
+        <!-- TAB 4: POINTS TABLE & NRR -->
+        <div class="tourney-tab-pane" id="tPanePoints" style="display:none;">
+          <!-- GROUP TABS (FOR GROUP STAGE FORMAT) -->
+          <div class="points-group-tabs-row" id="tPointsGroupTabsRow" style="display:none;">
+            <button type="button" class="p-group-tab active" data-ptgroup="all">All Groups</button>
+            <button type="button" class="p-group-tab" data-ptgroup="A">Group A</button>
+            <button type="button" class="p-group-tab" data-ptgroup="B">Group B</button>
+          </div>
+
+          <div class="points-table-card" id="tPointsTableContainer">
+            <!-- Dynamically populated responsive standings table -->
+          </div>
+
+          <!-- NRR CALCULATION INFO BOX -->
+          <div class="nrr-info-callout">
+            <div class="nrr-info-title"><i class="fa-solid fa-circle-info text-orange"></i> Net Run Rate (NRR) Formula</div>
+            <p>NRR = (Total Runs Scored / Total Overs Faced) - (Total Runs Conceded / Total Overs Bowled). If a team is bowled out, full quota of overs is applied.</p>
+          </div>
+        </div>
+
+        <!-- TAB 5: TOURNAMENT STATISTICS -->
+        <div class="tourney-tab-pane" id="tPaneStats" style="display:none;">
+          <!-- STATS CATEGORY TABS -->
+          <div class="tourney-stats-cat-bar">
+            <button type="button" class="ts-cat-btn active" data-tscat="batting">
+              <i class="fa-solid fa-baseball-bat-ball"></i> Top Batsmen
+            </button>
+            <button type="button" class="ts-cat-btn" data-tscat="bowling">
+              <i class="fa-solid fa-bullseye"></i> Top Bowlers
+            </button>
+            <button type="button" class="ts-cat-btn" data-tscat="boundaries">
+              <i class="fa-solid fa-bolt"></i> Most Sixes & Fours
+            </button>
+          </div>
+
+          <!-- ORANGE CAP & PURPLE CAP LEADERBOARD CONTAINERS -->
+          <div id="tStatsLeaderboardContainer">
+            <!-- Dynamically rendered statistics tables -->
+          </div>
+        </div>
+
+        <!-- TAB 6: RULES & REGULATIONS -->
+        <div class="tourney-tab-pane" id="tPaneRules" style="display:none;">
+          <div class="tourney-rules-card" id="tRulesContainer">
+            <!-- Dynamically populated rules -->
+          </div>
+        </div>
+
+        <!-- TAB 7: RESULTS & PLAYOFF BRACKET -->
+        <div class="tourney-tab-pane" id="tPaneResults" style="display:none;">
+          <!-- PLAYOFF / KNOCKOUT BRACKET -->
+          <div class="bracket-section-header">
+            <h4><i class="fa-solid fa-sitemap text-orange"></i> Playoff & Knockout Stage</h4>
+          </div>
+          <div class="playoff-bracket-container" id="tPlayoffBracketContainer">
+            <!-- Dynamically populated bracket cards -->
+          </div>
+
+          <!-- TOURNAMENT HONOURS & AWARDS -->
+          <div class="tourney-awards-section" id="tTournamentAwardsSection">
+            <div class="bracket-section-header">
+              <h4><i class="fa-solid fa-award text-orange"></i> Tournament Honours & Awards</h4>
+            </div>
+            <div class="tourney-awards-grid" id="tAwardsGridContainer">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM NAVIGATION BAR FOR SCREEN 11 -->
+    <nav class="home-bottom-nav">
+      <button type="button" class="nav-item" id="navHomeFromTourney">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+      </button>
+      <button type="button" class="nav-item" id="navMatchesFromTourney">
+        <i class="fa-solid fa-baseball-bat-ball"></i>
+        <span>Matches</span>
+      </button>
+      <div class="nav-center-plus-wrapper">
+        <button type="button" class="center-plus-button" id="centerPlusBtnTourney" title="Quick Actions">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+      </div>
+      <button type="button" class="nav-item active" id="navTourneyFromTourney">
+        <i class="fa-solid fa-trophy"></i>
+        <span>Tournaments</span>
+      </button>
+      <button type="button" class="nav-item" id="navMenuFromTourney">
+        <i class="fa-solid fa-bars"></i>
+        <span>Menu</span>
+      </button>
+    </nav>
+  </section>
+
+  <!-- =========================================
+       POPUP MODAL: BALL DIRECTION (ROUND GREEN GROUND)
+  ========================================== -->
+  <div class="modal-backdrop" id="ballDirectionModal" style="display:none;">
+    <div class="ball-direction-sheet">
+      <div class="sheet-header">
+        <div class="direction-header-title">
+          <span class="shot-boundary-pill" id="directionBoundaryBadge">FOUR 4</span>
+          <h3 id="directionModalTitle">Select Ball Direction</h3>
+        </div>
+        <button type="button" class="sheet-close-btn" id="directionModalCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="direction-modal-body">
+        <p class="direction-instruction">Tap a sector on the cricket ground or choose a chip below to log shot direction:</p>
+
+        <!-- VISUAL ROUND GREEN CRICKET GROUND -->
+        <div class="cricket-ground-wrapper">
+          <div class="cricket-ground-field" id="cricketGroundField">
+            <!-- 30 YARD CIRCLE -->
+            <div class="inner-circle-30yd">
+              <span class="field-circle-lbl">30 YD</span>
+            </div>
+
+            <!-- CENTER PITCH -->
+            <div class="center-pitch">
+              <div class="crease-line bowling"></div>
+              <div class="stumps-graphic bowler"></div>
+              <div class="pitch-strip"></div>
+              <div class="stumps-graphic batsman"></div>
+              <div class="crease-line batting"></div>
+            </div>
+
+            <!-- GROUND COMPASS LABELS / DIRECTION SECTORS (10 SECTORS) -->
+            <div class="ground-sector-zone sector-third-man" data-direction="Third Man">
+              <span>Third Man</span>
+            </div>
+            <div class="ground-sector-zone sector-point" data-direction="Point">
+              <span>Point</span>
+            </div>
+            <div class="ground-sector-zone sector-cover" data-direction="Cover">
+              <span>Cover</span>
+            </div>
+            <div class="ground-sector-zone sector-deep-cover" data-direction="Deep Cover">
+              <span>Deep Cover</span>
+            </div>
+            <div class="ground-sector-zone sector-long-off" data-direction="Long Off">
+              <span>Long Off</span>
+            </div>
+            <div class="ground-sector-zone sector-straight" data-direction="Straight">
+              <span>Straight</span>
+            </div>
+            <div class="ground-sector-zone sector-long-on" data-direction="Long On">
+              <span>Long On</span>
+            </div>
+            <div class="ground-sector-zone sector-mid-wicket" data-direction="Mid Wicket">
+              <span>Mid Wicket</span>
+            </div>
+            <div class="ground-sector-zone sector-square-leg" data-direction="Square Leg">
+              <span>Square Leg</span>
+            </div>
+            <div class="ground-sector-zone sector-fine-leg" data-direction="Fine Leg">
+              <span>Fine Leg</span>
+            </div>
+
+            <!-- ANIMATED BALL TRAIL POINTER -->
+            <div class="ball-trail-pointer" id="ballTrailPointer"></div>
+          </div>
+        </div>
+
+        <!-- SELECTED DIRECTION FEEDBACK STRIP -->
+        <div class="selected-direction-callout">
+          <span class="callout-lbl">Selected Direction:</span>
+          <strong class="callout-val" id="selectedDirectionLabel">Cover</strong>
+        </div>
+
+        <!-- QUICK DIRECTION CHIPS (RAPID 1-TAP MOBILE CONVENIENCE) -->
+        <div class="quick-direction-chips" id="quickDirectionChipsContainer">
+          <button type="button" class="dir-chip" data-direction="Third Man">Third Man</button>
+          <button type="button" class="dir-chip" data-direction="Point">Point</button>
+          <button type="button" class="dir-chip active" data-direction="Cover">Cover</button>
+          <button type="button" class="dir-chip" data-direction="Deep Cover">Deep Cover</button>
+          <button type="button" class="dir-chip" data-direction="Long Off">Long Off</button>
+          <button type="button" class="dir-chip" data-direction="Straight">Straight</button>
+          <button type="button" class="dir-chip" data-direction="Long On">Long On</button>
+          <button type="button" class="dir-chip" data-direction="Mid Wicket">Mid Wicket</button>
+          <button type="button" class="dir-chip" data-direction="Square Leg">Square Leg</button>
+          <button type="button" class="dir-chip" data-direction="Fine Leg">Fine Leg</button>
+        </div>
+
+        <!-- CONFIRM BOUNDARY BUTTON -->
+        <button type="button" class="btn-confirm-direction" id="btnConfirmDirection">
+          <i class="fa-solid fa-check"></i>
+          <span id="btnConfirmDirectionText">CONFIRM FOUR THROUGH COVER</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: WICKET / DISMISSAL
+  ========================================== -->
+  <div class="modal-backdrop" id="wicketModal" style="display:none;">
+    <div class="team-modal-sheet">
+      <div class="sheet-header">
+        <h3 class="red-text"><i class="fa-solid fa-ban"></i> Record Wicket Dismissal</h3>
+        <button type="button" class="sheet-close-btn" id="wicketModalCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <form id="wicketForm" class="modal-form">
+        <!-- DISMISSAL TYPE -->
+        <div class="form-group">
+          <label class="form-label">How was the batter dismissed? <span class="req">*</span></label>
+          <div class="modal-input-box">
+            <i class="fa-solid fa-triangle-exclamation text-orange"></i>
+            <select id="selectWicketType" required>
+              <option value="Bowled">🎯 Bowled</option>
+              <option value="Caught" selected>🧤 Caught</option>
+              <option value="LBW">🛡️ LBW (Leg Before Wicket)</option>
+              <option value="Run Out">🏃 Run Out</option>
+              <option value="Stumped">⚡ Stumped</option>
+              <option value="Hit Wicket">💥 Hit Wicket</option>
+              <option value="Retired Hurt">🏥 Retired Hurt</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- DISMISSED BATTER -->
+        <div class="form-group">
+          <label class="form-label">Who got OUT? <span class="req">*</span></label>
+          <div class="pill-toggle-group">
+            <label class="pill-toggle-label">
+              <input type="radio" name="outBatterRadio" value="striker" id="radioOutStriker" checked>
+              <span class="pill-toggle-btn" id="labelOutStriker">Striker</span>
+            </label>
+            <label class="pill-toggle-label">
+              <input type="radio" name="outBatterRadio" value="nonStriker" id="radioOutNonStriker">
+              <span class="pill-toggle-btn" id="labelOutNonStriker">Non-Striker</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- FIELDER INVOLVED (FOR CAUGHT / RUN OUT) -->
+        <div class="form-group" id="groupFielderInvolved">
+          <label class="form-label">Fielder / Catcher (Optional)</label>
+          <div class="modal-input-box">
+            <i class="fa-solid fa-hand"></i>
+            <input type="text" id="inputFielderName" placeholder="Fielder Name">
+          </div>
+        </div>
+
+        <!-- NEXT BATTER SELECTION -->
+        <div class="form-group" id="groupNextBatter">
+          <label class="form-label">Select Next Batter <span class="req">*</span></label>
+          <div class="modal-input-box">
+            <i class="fa-solid fa-user-plus text-orange"></i>
+            <select id="selectNextBatter">
+              <!-- Populated dynamically with remaining players -->
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-modal-submit red-btn" id="btnConfirmWicket">
+          <i class="fa-solid fa-check"></i> CONFIRM WICKET
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: EXTRAS (WIDE, NO BALL, BYES, PENALTY)
+  ========================================== -->
+  <div class="modal-backdrop" id="extrasModal" style="display:none;">
+    <div class="team-modal-sheet">
+      <div class="sheet-header">
+        <h3 id="extrasModalTitle">Record Extras</h3>
+        <button type="button" class="sheet-close-btn" id="extrasModalCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-form">
+        <p class="form-hint" id="extrasRuleHint">Wide does NOT count as a legal ball. Extra ball must be bowled.</p>
+
+        <div class="extras-options-grid" id="extrasOptionsGrid">
+          <!-- Populated dynamically based on Wide / No Ball / Bye / Leg Bye -->
+        </div>
+
+        <div class="form-group" style="margin-top:14px;">
+          <label class="form-label">Extra Runs Scored</label>
+          <div class="modal-input-box">
+            <i class="fa-solid fa-plus text-orange"></i>
+            <input type="number" id="inputCustomExtraRuns" value="1" min="1" max="10">
+          </div>
+        </div>
+
+        <button type="button" class="btn-modal-submit" id="btnConfirmExtras">
+          <i class="fa-solid fa-check"></i> CONFIRM EXTRAS
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: CHANGE BOWLER
+  ========================================== -->
+  <div class="modal-backdrop" id="changeBowlerModal" style="display:none;">
+    <div class="team-modal-sheet">
+      <div class="sheet-header">
+        <h3><i class="fa-solid fa-bullseye text-orange"></i> Select Next Bowler</h3>
+        <button type="button" class="sheet-close-btn" id="changeBowlerCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-form">
+        <p class="form-hint">According to cricket rules, the same bowler cannot bowl consecutive overs.</p>
+        <div class="bowlers-select-list" id="bowlersListContainer">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: EDIT / CORRECT SCORE
+  ========================================== -->
+  <div class="modal-backdrop" id="editScoreModal" style="display:none;">
+    <div class="team-modal-sheet">
+      <div class="sheet-header">
+        <h3><i class="fa-solid fa-pen-to-square text-orange"></i> Edit & Correct Score</h3>
+        <button type="button" class="sheet-close-btn" id="editScoreCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <form id="editScoreForm" class="modal-form">
+        <div class="form-row-dual">
+          <div class="form-group">
+            <label class="form-label">Total Runs</label>
+            <div class="modal-input-box">
+              <input type="number" id="editScoreRuns" min="0" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Total Wickets</label>
+            <div class="modal-input-box">
+              <input type="number" id="editScoreWickets" min="0" max="10" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row-dual">
+          <div class="form-group">
+            <label class="form-label">Overs Completed</label>
+            <div class="modal-input-box">
+              <input type="number" id="editScoreOvers" min="0" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Balls in Current Over (0-5)</label>
+            <div class="modal-input-box">
+              <input type="number" id="editScoreBalls" min="0" max="5" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Current Striker</label>
+          <div class="modal-input-box">
+            <select id="editSelectStriker"></select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Current Non-Striker</label>
+          <div class="modal-input-box">
+            <select id="editSelectNonStriker"></select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Current Bowler</label>
+          <div class="modal-input-box">
+            <select id="editSelectBowler"></select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-modal-submit" id="btnSaveScoreCorrections">
+          <i class="fa-solid fa-check"></i> APPLY CORRECTIONS
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: INNINGS BREAK SCREEN
+  ========================================== -->
+  <div class="modal-backdrop" id="inningsBreakModal" style="display:none;">
+    <div class="team-modal-sheet innings-break-sheet">
+      <div class="sheet-header">
+        <h3><i class="fa-solid fa-hourglass-half text-orange"></i> Innings Break</h3>
+        <button type="button" class="sheet-close-btn" id="inningsBreakCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-form">
+        <!-- 1ST INNINGS SCORE SUMMARY CARD -->
+        <div class="innings-break-card">
+          <div class="break-team-title" id="break1stInningsTeam">Team A Batting Summary</div>
+          <div class="break-score-row">
+            <span class="break-score" id="break1stInningsScore">165/6</span>
+            <span class="break-overs" id="break1stInningsOvers">(20.0 / 20 Ov)</span>
+            <span class="break-crr" id="break1stInningsCrr">CRR: 8.25</span>
+          </div>
+
+          <!-- TOP PERFORMERS IN 1ST INNINGS -->
+          <div class="break-performers-grid">
+            <div class="break-performer-box">
+              <div class="performer-badge"><i class="fa-solid fa-baseball-bat-ball"></i> Top Batsman</div>
+              <div class="performer-name" id="breakTopBatterName">Rohit Sharma</div>
+              <div class="performer-stat" id="breakTopBatterStat">68 (42b, 7x4, 3x6)</div>
+            </div>
+            <div class="break-performer-box">
+              <div class="performer-badge" style="color:#38bdf8;"><i class="fa-solid fa-bullseye"></i> Best Bowler</div>
+              <div class="performer-name" id="breakTopBowlerName">Jasprit Bumrah</div>
+              <div class="performer-stat" id="breakTopBowlerStat">3/22 (4.0 ov)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TARGET BOX FOR 2ND INNINGS -->
+        <div class="innings-target-banner">
+          <div class="target-label">2ND INNINGS EQUATION</div>
+          <div class="target-number-large" id="breakTargetRuns">Target: 166 Runs</div>
+          <div class="target-equation" id="breakTargetEquation">
+            <span id="breakChasingTeam">Team B</span> need 166 runs in 20.0 overs (RRR: 8.30)
+          </div>
+        </div>
+
+        <!-- ACTION BUTTONS -->
+        <div class="innings-break-actions">
+          <button type="button" class="btn-modal-submit" id="btnStartSecondInningsAction">
+            <i class="fa-solid fa-play"></i> START 2ND INNINGS
+          </button>
+          <button type="button" class="btn-modal-submit secondary-btn" id="btnView1stInningsScorecard">
+            <i class="fa-solid fa-table-list"></i> View 1st Innings Scorecard
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: 2ND INNINGS OPENERS SELECTION
+  ========================================== -->
+  <div class="modal-backdrop" id="secondInningsOpenersModal" style="display:none;">
+    <div class="team-modal-sheet">
+      <div class="sheet-header">
+        <h3><i class="fa-solid fa-users text-orange"></i> Select 2nd Innings Openers</h3>
+        <button type="button" class="sheet-close-btn" id="secondOpenersCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <form id="secondOpenersForm" class="modal-form">
+        <p class="form-hint" id="secondInningsBattingHint">Select opening batters and opening bowler for 2nd innings:</p>
+
+        <!-- STRIKER -->
+        <div class="form-group">
+          <label class="form-label">Opening Striker (*)</label>
+          <div class="modal-input-box">
+            <i class="fa-solid fa-baseball-bat-ball text-orange"></i>
+            <select id="select2ndStriker" required></select>
+          </div>
+        </div>
+
+        <!-- NON-STRIKER -->
+        <div class="form-group">
+          <label class="form-label">Opening Non-Striker</label>
+          <div class="modal-input-box">
+            <i class="fa-solid fa-baseball-bat-ball"></i>
+            <select id="select2ndNonStriker" required></select>
+          </div>
+        </div>
+
+        <!-- BOWLER -->
+        <div class="form-group">
+          <label class="form-label">Opening Bowler (from Bowling Team)</label>
+          <div class="modal-input-box">
+            <i class="fa-solid fa-bullseye text-orange"></i>
+            <select id="select2ndBowler" required></select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-modal-submit" id="btnConfirm2ndOpeners">
+          <i class="fa-solid fa-check"></i> START SCORING 2ND INNINGS
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: SUPER OVER LAUNCHER
+  ========================================== -->
+  <div class="modal-backdrop" id="superOverModal" style="display:none;">
+    <div class="team-modal-sheet">
+      <div class="sheet-header">
+        <h3 class="gold-text"><i class="fa-solid fa-bolt"></i> Super Over Eliminator</h3>
+        <button type="button" class="sheet-close-btn" id="superOverCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-form" style="text-align:center;">
+        <div class="match-celebration-icon">⚡</div>
+        <h4 style="font-size:17px;color:#fff;margin:8px 0;">MATCH TIED!</h4>
+        <p class="form-hint" style="margin-bottom:14px;">
+          Both teams scored equal runs. Play a 1-Over (6 legal balls, max 2 wickets) Super Over to decide the winner!
+        </p>
+
+        <div class="form-group" style="text-align:left;">
+          <label class="form-label">Super Over Batting First Team</label>
+          <div class="modal-input-box">
+            <i class="fa-solid fa-shield-halved text-orange"></i>
+            <select id="selectSuperOverBattingFirst"></select>
+          </div>
+        </div>
+
+        <button type="button" class="btn-modal-submit gold-btn" id="btnLaunchSuperOver">
+          <i class="fa-solid fa-play"></i> START SUPER OVER
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: COMPREHENSIVE FINAL MATCH HUB & AWARDS
+  ========================================== -->
+  <div class="modal-backdrop" id="finalMatchModal" style="display:none;">
+    <div class="team-modal-sheet final-match-sheet">
+      <div class="sheet-header">
+        <div class="final-match-title-wrap">
+          <span class="final-tourney-pill" id="finalTourneyBadge">Cric Yuva Match</span>
+          <h3 id="finalMatchHeaderTitle"><i class="fa-solid fa-trophy text-orange"></i> Match Concluded</h3>
+        </div>
+        <button type="button" class="sheet-close-btn" id="finalMatchCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-form final-match-body">
+        <!-- MATCH RESULT HERO BANNER -->
+        <div class="final-result-hero">
+          <div class="final-result-icon">🏆</div>
+          <div class="final-result-text" id="finalResultBannerText">Mumbai Yuva won by 18 runs</div>
+          <div class="final-match-meta" id="finalMatchVenueDate">Main Ground • 20 Overs</div>
+        </div>
+
+        <!-- TWO INNINGS MINI COMPARISON -->
+        <div class="final-innings-comparison">
+          <div class="final-inn-row" id="finalInn1Summary">
+            <span class="final-inn-team">Team A</span>
+            <span class="final-inn-score">165/6 (20.0 Ov)</span>
+          </div>
+          <div class="final-inn-row" id="finalInn2Summary">
+            <span class="final-inn-team">Team B</span>
+            <span class="final-inn-score">147/9 (20.0 Ov)</span>
+          </div>
+        </div>
+
+        <!-- MATCH AWARDS SECTION -->
+        <div class="final-section-heading">
+          <i class="fa-solid fa-award text-orange"></i> Match Awards
+        </div>
+        <div class="match-awards-container" id="matchAwardsContainer">
+          <!-- PLAYER OF THE MATCH -->
+          <div class="award-card potm-card">
+            <div class="award-badge-icon"><i class="fa-solid fa-crown"></i></div>
+            <div class="award-content">
+              <span class="award-type-label">PLAYER OF THE MATCH</span>
+              <h4 class="award-winner-name" id="potmWinnerName">Player Name</h4>
+              <p class="award-winner-team" id="potmWinnerTeam">Team Name</p>
+              <div class="award-stat-pill" id="potmWinnerStat">68 runs & 2/18</div>
+            </div>
+          </div>
+
+          <!-- BEST BATSMAN & BEST BOWLER -->
+          <div class="dual-awards-row">
+            <div class="award-card mini-award">
+              <div class="award-badge-icon bat"><i class="fa-solid fa-baseball-bat-ball"></i></div>
+              <div class="award-content">
+                <span class="award-type-label">BEST BATSMAN</span>
+                <h5 class="award-winner-name" id="bestBatterName">Top Batter</h5>
+                <p class="award-winner-team" id="bestBatterTeam">Team</p>
+                <div class="award-stat-pill" id="bestBatterStat">68 (42b)</div>
+              </div>
+            </div>
+
+            <div class="award-card mini-award">
+              <div class="award-badge-icon bowl"><i class="fa-solid fa-bullseye"></i></div>
+              <div class="award-content">
+                <span class="award-type-label">BEST BOWLER</span>
+                <h5 class="award-winner-name" id="bestBowlerName">Top Bowler</h5>
+                <p class="award-winner-team" id="bestBowlerTeam">Team</p>
+                <div class="award-stat-pill" id="bestBowlerStat">3/22 (4 Ov)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ACTION BUTTONS GRID -->
+        <div class="final-actions-grid">
+          <button type="button" class="btn-final-action" id="btnFinalViewScorecard">
+            <i class="fa-solid fa-table-list text-orange"></i>
+            <span>Full Scorecard</span>
+          </button>
+
+          <button type="button" class="btn-final-action" id="btnFinalViewCommentary">
+            <i class="fa-solid fa-microphone-lines text-orange"></i>
+            <span>Commentary</span>
+          </button>
+
+          <button type="button" class="btn-final-action" id="btnFinalShareMatch">
+            <i class="fa-solid fa-share-nodes text-orange"></i>
+            <span>Share Match</span>
+          </button>
+
+          <button type="button" class="btn-final-action" id="btnFinalSaveHistory">
+            <i class="fa-solid fa-bookmark text-orange"></i>
+            <span>Save to History</span>
+          </button>
+        </div>
+
+        <button type="button" class="btn-modal-submit" id="btnFinalHome" style="margin-top:12px;">
+          <i class="fa-solid fa-house"></i> RETURN TO HOME
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="cricYuvaToast" class="cric-yuva-toast" style="display:none;"></div>
+
+  <!-- =========================================
+       POPUP MODAL: MATCH HISTORY DETAILS VIEW
+  ========================================== -->
+  <div class="modal-backdrop" id="historyDetailsModal" style="display:none;">
+    <div class="team-modal-sheet history-details-sheet">
+      <div class="sheet-header">
+        <div class="history-modal-header-text">
+          <span class="history-detail-badge" id="historyModalTourney">Tournament</span>
+          <h3 id="historyModalTitle"><i class="fa-solid fa-trophy text-orange"></i> Match Details</h3>
+        </div>
+        <button type="button" class="sheet-close-btn" id="historyDetailsCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-form history-modal-body">
+        <!-- MATCH RESULT HERO -->
+        <div class="history-detail-hero">
+          <div class="hero-top-date" id="historyModalDate">Match Date & Time</div>
+          <div class="hero-result-text" id="historyModalResult">Winner Info</div>
+          <div class="hero-venue-overs" id="historyModalVenueOvers">Venue • Overs</div>
+        </div>
+
+        <!-- TEAMS SCORE SUMMARY BOX -->
+        <div class="history-scores-comparison">
+          <div class="history-team-score-card" id="historyTeamACard">
+            <div class="h-team-name" id="historyTeamAName">Team A</div>
+            <div class="h-team-runs" id="historyTeamARuns">165/6 <small>(20.0)</small></div>
+          </div>
+          <div class="history-team-score-card" id="historyTeamBCard">
+            <div class="h-team-name" id="historyTeamBName">Team B</div>
+            <div class="h-team-runs" id="historyTeamBRuns">148/9 <small>(20.0)</small></div>
+          </div>
+        </div>
+
+        <!-- DETAILS TABS (Summary, Full Scorecard, Commentary, Awards) -->
+        <div class="history-details-nav-tabs">
+          <button type="button" class="h-nav-tab active" data-htab="summary">Summary & Awards</button>
+          <button type="button" class="h-nav-tab" data-htab="scorecard">Scorecard</button>
+          <button type="button" class="h-nav-tab" data-htab="commentary">Commentary</button>
+        </div>
+
+        <!-- TAB CONTENT 1: SUMMARY & AWARDS -->
+        <div class="history-tab-pane" id="hPaneSummary">
+          <!-- AWARDS CONTAINER -->
+          <div class="final-section-heading" style="margin-top:10px;">
+            <i class="fa-solid fa-award text-orange"></i> Match Awards
+          </div>
+          <div class="match-awards-container" id="hModalAwardsContainer">
+            <!-- DYNAMICALLY POPULATED AWARDS -->
+          </div>
+
+          <!-- TOSS & MATCH INFO -->
+          <div class="history-info-list-card">
+            <div class="h-info-row">
+              <span class="h-info-lbl"><i class="fa-solid fa-coins text-orange"></i> Toss:</span>
+              <span class="h-info-val" id="hModalTossText">Toss Info</span>
+            </div>
+            <div class="h-info-row">
+              <span class="h-info-lbl"><i class="fa-solid fa-location-dot text-orange"></i> Venue:</span>
+              <span class="h-info-val" id="hModalVenueText">Main Ground</span>
+            </div>
+            <div class="h-info-row">
+              <span class="h-info-lbl"><i class="fa-solid fa-calendar-day text-orange"></i> Date & Time:</span>
+              <span class="h-info-val" id="hModalDateTimeText">Today</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB CONTENT 2: SCORECARD -->
+        <div class="history-tab-pane" id="hPaneScorecard" style="display:none;">
+          <div id="historyModalScorecardContainer" class="history-scorecard-render-area">
+            <!-- DYNAMIC FULL SCORECARD RENDER -->
+          </div>
+        </div>
+
+        <!-- TAB CONTENT 3: COMMENTARY -->
+        <div class="history-tab-pane" id="hPaneCommentary" style="display:none;">
+          <div class="history-commentary-feed" id="historyModalCommentaryList">
+            <!-- DYNAMIC COMMENTARY FEED -->
+          </div>
+        </div>
+
+        <!-- MODAL BOTTOM ACTIONS -->
+        <div class="history-detail-modal-actions">
+          <button type="button" class="btn-final-action" id="btnHistoryShareMatch">
+            <i class="fa-solid fa-share-nodes text-orange"></i>
+            <span>Share Match</span>
+          </button>
+          <button type="button" class="btn-final-action danger-btn" id="btnHistoryDeleteThisMatch">
+            <i class="fa-solid fa-trash-can"></i>
+            <span>Delete Match</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: DELETE CONFIRMATION
+  ========================================== -->
+  <div class="modal-backdrop" id="deleteConfirmModal" style="display:none;">
+    <div class="team-modal-sheet delete-confirm-sheet">
+      <div class="sheet-header">
+        <h3 style="color:#ef4444;"><i class="fa-solid fa-triangle-exclamation"></i> Confirm Deletion</h3>
+        <button type="button" class="sheet-close-btn" id="deleteConfirmCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-form" style="text-align:center;">
+        <div class="delete-warning-icon">🗑️</div>
+        <h4 id="deleteConfirmTitle" style="color:#fff;font-size:16px;margin:8px 0;">Delete Match?</h4>
+        <p id="deleteConfirmMessage" style="color:#94a3b8;font-size:12px;margin-bottom:16px;">
+          Are you sure you want to delete this match from history? This action cannot be undone.
+        </p>
+
+        <div class="dual-actions-row">
+          <button type="button" class="btn-modal-submit danger-btn-solid" id="btnConfirmDeleteAction">
+            <i class="fa-solid fa-trash"></i> DELETE
+          </button>
+          <button type="button" class="btn-modal-submit secondary-btn" id="btnCancelDeleteAction">
+            CANCEL
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: COMPLETE PLAYER STATS & PROFILE
+  ========================================== -->
+  <div class="modal-backdrop" id="playerStatsDetailModal" style="display:none;">
+    <div class="team-modal-sheet player-detail-modal-sheet">
+      <div class="sheet-header">
+        <div class="pstats-modal-header-text">
+          <span class="pstats-role-badge" id="pStatsHeaderRole">PLAYER PROFILE</span>
+          <h3 id="pStatsHeaderName"><i class="fa-solid fa-id-card text-orange"></i> Player Statistics</h3>
+        </div>
+        <button type="button" class="sheet-close-btn" id="playerStatsDetailCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-form pstats-modal-body">
+        <!-- PLAYER HERO CARD -->
+        <div class="player-profile-hero">
+          <div class="p-hero-avatar-box">
+            <div class="p-hero-avatar" id="pStatsAvatar">RS</div>
+            <div class="p-hero-num" id="pStatsJersey">#18</div>
+          </div>
+          <div class="p-hero-info">
+            <div class="p-hero-name" id="pStatsName">Rohit Sharma</div>
+            <div class="p-hero-team-role">
+              <span class="p-hero-team" id="pStatsTeam">Royal Kings</span>
+              <span class="p-dot-sep">•</span>
+              <span class="p-hero-role" id="pStatsRole">Top-order Batter</span>
+            </div>
+            <div class="p-hero-styles" id="pStatsStyles">RHB • Right-arm Offbreak</div>
+          </div>
+        </div>
+
+        <!-- QUICK SUMMARY PILLS -->
+        <div class="pstats-quick-metrics-row">
+          <div class="metric-pill">
+            <span class="m-lbl">Matches</span>
+            <span class="m-val" id="pStatsQuickMat">0</span>
+          </div>
+          <div class="metric-pill">
+            <span class="m-lbl">Runs</span>
+            <span class="m-val orange-text" id="pStatsQuickRuns">0</span>
+          </div>
+          <div class="metric-pill">
+            <span class="m-lbl">Wickets</span>
+            <span class="m-val purple-text" id="pStatsQuickWkts">0</span>
+          </div>
+          <div class="metric-pill">
+            <span class="m-lbl">Catches</span>
+            <span class="m-val" id="pStatsQuickCatches">0</span>
+          </div>
+        </div>
+
+        <!-- DETAIL TABS (Overview / Matches Log) -->
+        <div class="pstats-modal-tabs">
+          <button type="button" class="pstats-tab-btn active" data-ptab="overview">Career Overview</button>
+          <button type="button" class="pstats-tab-btn" data-ptab="matches">Match-by-Match Logs</button>
+        </div>
+
+        <!-- TAB 1: CAREER STATS OVERVIEW -->
+        <div class="pstats-tab-pane" id="pPaneOverview">
+          <!-- 1. BATTING STATISTICS BOX -->
+          <div class="pstats-card-group">
+            <div class="pstats-group-header">
+              <i class="fa-solid fa-baseball-bat-ball text-orange"></i>
+              <h4>Batting & Fielding Profile</h4>
+            </div>
+
+            <div class="pstats-grid-4">
+              <div class="pstat-item">
+                <span class="pstat-lbl">Matches</span>
+                <strong class="pstat-val" id="pStatBatMat">0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Innings</span>
+                <strong class="pstat-val" id="pStatBatInns">0</strong>
+              </div>
+              <div class="pstat-item highlight-item">
+                <span class="pstat-lbl">Total Runs</span>
+                <strong class="pstat-val text-orange" id="pStatBatRuns">0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Highest Score</span>
+                <strong class="pstat-val" id="pStatBatHS">0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Balls Faced</span>
+                <strong class="pstat-val" id="pStatBatBF">0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Fours (4s)</span>
+                <strong class="pstat-val" id="pStatBat4s">0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Sixes (6s)</span>
+                <strong class="pstat-val" id="pStatBat6s">0</strong>
+              </div>
+              <div class="pstat-item highlight-item">
+                <span class="pstat-lbl">Batting Avg</span>
+                <strong class="pstat-val" id="pStatBatAvg">0.00</strong>
+              </div>
+              <div class="pstat-item highlight-item">
+                <span class="pstat-lbl">Strike Rate</span>
+                <strong class="pstat-val" id="pStatBatSR">0.00</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Ducks</span>
+                <strong class="pstat-val" id="pStatBatDucks">0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">50s / 100s</span>
+                <strong class="pstat-val" id="pStatBatMilestones">0 / 0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Boundary %</span>
+                <strong class="pstat-val" id="pStatBatBoundaryPct">0%</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. BOWLING STATISTICS BOX -->
+          <div class="pstats-card-group">
+            <div class="pstats-group-header">
+              <i class="fa-solid fa-bullseye purple-text"></i>
+              <h4>Bowling Profile</h4>
+            </div>
+
+            <div class="pstats-grid-4">
+              <div class="pstat-item">
+                <span class="pstat-lbl">Matches Bowled</span>
+                <strong class="pstat-val" id="pStatBowlMat">0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Overs Bowled</span>
+                <strong class="pstat-val" id="pStatBowlOvers">0.0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Maidens</span>
+                <strong class="pstat-val" id="pStatBowlMaidens">0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Runs Conceded</span>
+                <strong class="pstat-val" id="pStatBowlRuns">0</strong>
+              </div>
+              <div class="pstat-item highlight-item">
+                <span class="pstat-lbl">Wickets</span>
+                <strong class="pstat-val purple-text" id="pStatBowlWkts">0</strong>
+              </div>
+              <div class="pstat-item highlight-item">
+                <span class="pstat-lbl">Best Bowling (BBI)</span>
+                <strong class="pstat-val" id="pStatBowlBBI">-</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Economy</span>
+                <strong class="pstat-val" id="pStatBowlEcon">0.00</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Bowling Avg</span>
+                <strong class="pstat-val" id="pStatBowlAvg">0.00</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. FIELDING STATISTICS BOX -->
+          <div class="pstats-card-group">
+            <div class="pstats-group-header">
+              <i class="fa-solid fa-hands text-orange"></i>
+              <h4>Fielding Profile</h4>
+            </div>
+
+            <div class="pstats-grid-4">
+              <div class="pstat-item">
+                <span class="pstat-lbl">Catches</span>
+                <strong class="pstat-val" id="pStatFieldCatches">0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Run Outs</span>
+                <strong class="pstat-val" id="pStatFieldRunOuts">0</strong>
+              </div>
+              <div class="pstat-item">
+                <span class="pstat-lbl">Stumpings</span>
+                <strong class="pstat-val" id="pStatFieldStumpings">0</strong>
+              </div>
+              <div class="pstat-item highlight-item">
+                <span class="pstat-lbl">Total Dismissals</span>
+                <strong class="pstat-val" id="pStatFieldTotal">0</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: MATCH-BY-MATCH LOGS -->
+        <div class="pstats-tab-pane" id="pPaneMatches" style="display:none;">
+          <div class="pstats-match-logs-list" id="pStatsMatchLogsList">
+            <!-- Dynamically populated per match -->
+          </div>
+        </div>
+
+        <!-- BOTTOM ACTIONS -->
+        <div class="history-detail-modal-actions" style="margin-top:10px;">
+          <button type="button" class="btn-final-action" id="btnSharePlayerProfile">
+            <i class="fa-solid fa-share-nodes text-orange"></i>
+            <span>Share Profile</span>
+          </button>
+          <button type="button" class="btn-final-action secondary-btn" id="btnClosePlayerProfile">
+            <i class="fa-solid fa-check"></i>
+            <span>Done</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       POPUP MODAL: INNINGS BREAK / MATCH RESULT (FALLBACK)
+  ========================================== -->
+  <div class="modal-backdrop" id="matchStatusModal" style="display:none;">
+    <div class="team-modal-sheet">
+      <div class="sheet-header">
+        <h3 id="matchStatusModalTitle">Innings Completed!</h3>
+        <button type="button" class="sheet-close-btn" id="matchStatusCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-form" style="text-align:center;">
+        <div class="match-celebration-icon" id="matchStatusIcon">🏆</div>
+        <h4 id="matchStatusHeading" style="font-size:18px; margin: 8px 0; color:#fff;">1st Innings Complete!</h4>
+        <p id="matchStatusDesc" style="font-size:13px; color:#a0a7bc; margin-bottom:16px;">
+          Team scored 150/6 in 20.0 Overs. Target for 2nd Innings is 151 runs.
+        </p>
+
+        <button type="button" class="btn-modal-submit" id="btnActionMatchStatus">
+          <i class="fa-solid fa-play"></i> START 2ND INNINGS
+        </button>
+      </div>
+    </div>
+  </div>
+ <div class="modal-backdrop" id="teamModal" style="display:none;">
+ <div class="team-modal-sheet">
+ <div class="sheet-header">
+ <h3 id="teamModalTitle">Create Team</h3>
+ <button type="button" class="sheet-close-btn" id="teamModalCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+ </div>
+ 
+ <form id="teamForm" class="modal-form">
+ 
+ <!-- TEAM LOGO UPLOAD -->
+ <div class="form-group-center">
+ <label class="form-label-center">Team Logo / Crest</label>
+ <div class="team-logo-picker" id="teamLogoPickerBox">
+ <div class="team-logo-preview" id="teamLogoModalPreview">
+ <i class="fa-solid fa-shield-halved"></i>
+ </div>
+ <div class="logo-upload-hint">
+ <i class="fa-solid fa-camera"></i> Upload Logo
+ </div>
+ <input type="file" id="teamLogoFileInput" accept="image/*" style="display:none;">
+ </div>
+ </div>
+
+ <!-- TEAM NAME -->
+ <div class="form-group">
+ <label for="inputTeamName" class="form-label">Team Name <span class="req">*</span></label>
+ <div class="modal-input-box">
+ <i class="fa-solid fa-users"></i>
+ <input type="text" id="inputTeamName" placeholder="e.g. Mumbai Strikers XI" required>
+ </div>
+ </div>
+
+ <!-- CAPTAIN SELECTION / NAME -->
+ <div class="form-group">
+ <label for="inputCaptainName" class="form-label">Captain (C) <span class="req">*</span></label>
+ <div class="modal-input-box">
+ <i class="fa-solid fa-crown text-orange"></i>
+ <input type="text" id="inputCaptainName" placeholder="Captain Player Name" required>
+ </div>
+ <small class="form-hint" id="autoCaptainHint">Tip: You can use your logged-in profile name.</small>
+ </div>
+
+ <!-- VICE-CAPTAIN SELECTION / NAME -->
+ <div class="form-group">
+ <label for="inputViceCaptainName" class="form-label">Vice-Captain (VC)</label>
+ <div class="modal-input-box">
+ <i class="fa-solid fa-medal text-orange"></i>
+ <input type="text" id="inputViceCaptainName" placeholder="Vice-Captain Player Name">
+ </div>
+ </div>
+
+ <button type="submit" class="btn-modal-submit" id="btnSaveTeam">
+ <i class="fa-solid fa-check"></i> SAVE TEAM
+ </button>
+
+ </form>
+ </div>
+ </div>
+
+ <!-- =========================================
+ ADD / EDIT PLAYER MODAL
+ ========================================== -->
+ <div class="modal-backdrop" id="playerModal" style="display:none;">
+ <div class="team-modal-sheet">
+ <div class="sheet-header">
+ <h3 id="playerModalTitle">Add Squad Player</h3>
+ <button type="button" class="sheet-close-btn" id="playerModalCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+ </div>
+
+ <form id="playerForm" class="modal-form">
+ 
+ <!-- PLAYER PHOTO UPLOAD -->
+ <div class="form-group-center">
+ <div class="player-photo-picker" id="playerPhotoPickerBox">
+ <div class="player-photo-preview" id="playerPhotoModalPreview">
+ <i class="fa-regular fa-user"></i>
+ </div>
+ <div class="logo-upload-hint">
+ <i class="fa-solid fa-camera"></i> Player Photo
+ </div>
+ <input type="file" id="playerPhotoFileInput" accept="image/*" style="display:none;">
+ </div>
+ </div>
+
+ <!-- PLAYER NAME -->
+ <div class="form-group">
+ <label for="inputPlayerName" class="form-label">Player Name <span class="req">*</span></label>
+ <div class="modal-input-box">
+ <i class="fa-solid fa-user"></i>
+ <input type="text" id="inputPlayerName" placeholder="Enter Full Name" required>
+ </div>
+ </div>
+
+ <!-- ROLE DROPDOWN -->
+ <div class="form-group">
+ <label for="selectPlayerRole" class="form-label">Playing Role <span class="req">*</span></label>
+ <div class="modal-input-box">
+ <i class="fa-solid fa-baseball-bat-ball"></i>
+ <select id="selectPlayerRole" required>
+ <option value="Batsman">🏏 Batsman</option>
+ <option value="Bowler">🎯 Bowler</option>
+ <option value="All-Rounder">⚡ All-Rounder</option>
+ <option value="Wicket Keeper">🧤 Wicket Keeper</option>
+ </select>
+ </div>
+ </div>
+
+ <!-- JERSEY NUMBER -->
+ <div class="form-group">
+ <label for="inputPlayerJersey" class="form-label">Jersey Number (Optional)</label>
+ <div class="modal-input-box">
+ <i class="fa-solid fa-shirt"></i>
+ <input type="number" id="inputPlayerJersey" placeholder="e.g. 18, 45, 7" min="0" max="999">
+ </div>
+ </div>
+
+ <!-- DESIGNATIONS (C / VC) -->
+ <div class="form-group">
+ <label class="form-label">Squad Designation</label>
+ <div class="designation-checkboxes">
+ <label class="designation-toggle">
+ <input type="checkbox" id="checkIsCaptain">
+ <span class="designation-badge cap">👑 Captain (C)</span>
+ </label>
+ <label class="designation-toggle">
+ <input type="checkbox" id="checkIsViceCaptain">
+ <span class="designation-badge vc">🎖️ Vice-Captain (VC)</span>
+ </label>
+ </div>
+ </div>
+
+ <!-- Hidden field for editing existing player ID -->
+ <input type="hidden" id="editPlayerId" value="">
+
+ <button type="submit" class="btn-modal-submit" id="btnSavePlayer">
+ <i class="fa-solid fa-user-check"></i> SAVE PLAYER
+ </button>
+
+ </form>
+ </div>
+ </div>
+
+ <!-- =========================================
+ 3-LINE MENU SIDE DRAWER
+ ========================================== -->
+ <div class="menu-drawer-overlay" id="menuDrawerOverlay"></div>
+ <aside class="menu-drawer" id="menuDrawer">
+ <div class="drawer-header">
+ <div class="drawer-user-info" id="drawerProfileClick">
+ <div class="drawer-avatar" id="drawerAvatar">
+ <span id="drawerAvatarInitial">P</span>
+ </div>
+ <div class="drawer-user-text">
+ <h4 id="drawerUserName">Player Name</h4>
+ <p id="drawerUserMobile">+91 0000000000</p>
+ <span class="drawer-badge-id" id="drawerPlayerId">CY20240001</span>
+ </div>
+ </div>
+ <button type="button" class="drawer-close-btn" id="drawerCloseBtn">
+ <i class="fa-solid fa-xmark"></i>
+ </button>
+ </div>
+
+ <div class="drawer-menu-list">
+ <button type="button" class="drawer-menu-item" id="drawerItemProfile">
+ <i class="fa-regular fa-user"></i>
+ <span>My Profile</span>
+ <i class="fa-solid fa-chevron-right arrow-end"></i>
+ </button>
+
+ <button type="button" class="drawer-menu-item" id="drawerItemTeam">
+ <i class="fa-solid fa-users-viewfinder"></i>
+ <span>My Team</span>
+ <i class="fa-solid fa-chevron-right arrow-end"></i>
+ </button>
+
+ <button type="button" class="drawer-menu-item" id="drawerItemMatches">
+ <i class="fa-solid fa-baseball-bat-ball"></i>
+ <span>Matches & Fixtures</span>
+ <i class="fa-solid fa-chevron-right arrow-end"></i>
+ </button>
+
+ <button type="button" class="drawer-menu-item" id="drawerItemTournament">
+ <i class="fa-solid fa-trophy"></i>
+ <span>Tournaments</span>
+ <i class="fa-solid fa-chevron-right arrow-end"></i>
+ </button>
+
+ <button type="button" class="drawer-menu-item" id="drawerItemStats">
+ <i class="fa-solid fa-chart-column"></i>
+ <span>Leaderboard & Stats</span>
+ <i class="fa-solid fa-chevron-right arrow-end"></i>
+ </button>
+
+ <div class="drawer-divider"></div>
+
+ <button type="button" class="drawer-menu-item" id="drawerItemSettings">
+ <i class="fa-solid fa-gear"></i>
+ <span>Settings</span>
+ </button>
+
+ <button type="button" class="drawer-menu-item" id="drawerItemHelp">
+ <i class="fa-solid fa-circle-question"></i>
+ <span>Help & Support</span>
+ </button>
+
+ <div class="drawer-divider"></div>
+
+ <button type="button" class="drawer-menu-item logout-item" id="drawerLogoutBtn">
+ <i class="fa-solid fa-right-from-bracket"></i>
+ <span>Log Out</span>
+ </button>
+ </div>
+ </aside>
+
+ <!-- =========================================
+ CENTER PLUS (+) QUICK ACTIONS MODAL
+ ========================================== -->
+ <div class="modal-backdrop" id="quickPlusModalBackdrop" style="display:none;">
+ <div class="quick-plus-sheet">
+ <div class="sheet-header">
+ <h3>Quick Cricket Action</h3>
+ <button type="button" class="sheet-close-btn" id="quickPlusCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+ </div>
+ <div class="quick-actions-grid">
+ <button type="button" class="quick-action-card" id="qaStartMatch">
+ <div class="qa-icon"><i class="fa-solid fa-play"></i></div>
+ <span>Start New Match</span>
+ </button>
+ <button type="button" class="quick-action-card" id="qaCreateTournament">
+ <div class="qa-icon"><i class="fa-solid fa-trophy"></i></div>
+ <span>Create Tournament</span>
+ </button>
+ <button type="button" class="quick-action-card" id="qaAddTeam">
+ <div class="qa-icon"><i class="fa-solid fa-users"></i></div>
+ <span>Add / Create Team</span>
+ </button>
+ <button type="button" class="quick-action-card" id="qaLiveStream">
+ <div class="qa-icon"><i class="fa-solid fa-video"></i></div>
+ <span>Start Live Stream</span>
+ </button>
+ </div>
+ </div>
+ </div>
+
+ <!-- =========================================
+ SCORECARD MODAL
+ ========================================== -->
+ <div class="modal-backdrop" id="scorecardModal" style="display:none;">
+ <div class="scorecard-popup">
+ <div class="popup-header">
+ <h3>Live Match Scorecard</h3>
+ <button type="button" class="sheet-close-btn" id="scorecardCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+ </div>
+ <div class="popup-body">
+ <div class="scorecard-match-header">
+ <span class="title">Mumbai Yuva vs Delhi Strikers</span>
+ <span class="tag">T20 Semi-Final</span>
+ </div>
+ 
+ <div class="scorecard-inning-box">
+ <h4>Delhi Strikers: 185/6 (20.0 Ov)</h4>
+ <table class="scorecard-mini-table">
+ <thead>
+ <tr><th>Batter</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr>
+ </thead>
+ <tbody>
+ <tr><td>A. Kumar (c)</td><td>74</td><td>42</td><td>8</td><td>3</td><td>176.2</td></tr>
+ <tr><td>K. Verma</td><td>38</td><td>25</td><td>4</td><td>1</td><td>152.0</td></tr>
+ <tr><td>S. Gill</td><td>28</td><td>18</td><td>2</td><td>2</td><td>155.5</td></tr>
+ </tbody>
+ </table>
+ </div>
+
+ <div class="scorecard-inning-box">
+ <h4>Mumbai Yuva: 142/3 (15.2 Ov) • Target 186</h4>
+ <table class="scorecard-mini-table">
+ <thead>
+ <tr><th>Batter</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr>
+ </thead>
+ <tbody>
+ <tr><td>R. Sharma *</td><td>58</td><td>34</td><td>6</td><td>3</td><td>170.5</td></tr>
+ <tr><td>V. Kohli</td><td>42</td><td>26</td><td>4</td><td>1</td><td>161.5</td></tr>
+ <tr><td>S. Yadav</td><td>22</td><td>14</td><td>2</td><td>1</td><td>157.1</td></tr>
+ </tbody>
+ </table>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <!-- =========================================
+ NOTIFICATIONS MODAL
+ ========================================== -->
+ <div class="modal-backdrop" id="notifModal" style="display:none;">
+ <div class="notif-popup">
+ <div class="popup-header">
+ <h3>Notifications</h3>
+ <button type="button" class="sheet-close-btn" id="notifCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+ </div>
+ <div class="notif-list">
+ <div class="notif-item unread">
+ <div class="notif-icon"><i class="fa-solid fa-baseball-bat-ball"></i></div>
+ <div class="notif-text">
+ <b>Live Match Started!</b>
+ <p>Mumbai Yuva vs Delhi Strikers semi-final is now live.</p>
+ <small>10 mins ago</small>
+ </div>
+ </div>
+ <div class="notif-item">
+ <div class="notif-icon"><i class="fa-solid fa-trophy"></i></div>
+ <div class="notif-text">
+ <b>Tournament Registered</b>
+ <p>Your team is registered for Yuva Cup 2026.</p>
+ <small>2 hours ago</small>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <!-- =========================================
+      POPUP MODAL: CREATE TOURNAMENT WIZARD
+ ========================================== -->
+ <div class="modal-backdrop" id="createTournamentModal" style="display:none;">
+   <div class="team-modal-sheet create-tourney-sheet">
+     <div class="sheet-header">
+       <div class="tourney-modal-title-wrap">
+         <span class="create-badge">WIZARD</span>
+         <h3><i class="fa-solid fa-trophy text-orange"></i> Create Tournament</h3>
+       </div>
+       <button type="button" class="sheet-close-btn" id="createTourneyCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+     </div>
+
+     <form id="createTournamentForm" class="modal-form tourney-wizard-form">
+       <!-- STEP INDICATOR -->
+       <div class="tourney-wizard-steps-indicator">
+         <div class="w-step active" id="wStepTab1">1. Info & Format</div>
+         <div class="w-step" id="wStepTab2">2. Teams</div>
+         <div class="w-step" id="wStepTab3">3. Rules & Venues</div>
+       </div>
+
+       <!-- WIZARD STEP 1: BASIC INFO & FORMAT -->
+       <div class="tourney-wizard-step-pane active" id="wStepPane1">
+         <!-- TOURNAMENT NAME -->
+         <div class="form-group">
+           <label for="inputTourneyName" class="form-label">Tournament Name <span class="req">*</span></label>
+           <div class="modal-input-box">
+             <i class="fa-solid fa-trophy text-orange"></i>
+             <input type="text" id="inputTourneyName" placeholder="e.g. Yuva Premier Cup 2026" required>
+           </div>
+         </div>
+
+         <!-- TOURNAMENT LOGO / ICON PICKER -->
+         <div class="form-group">
+           <label class="form-label">Tournament Icon / Trophy Logo</label>
+           <div class="tourney-logo-selection-row">
+             <div class="icon-chip active" data-icon="🏆">🏆</div>
+             <div class="icon-chip" data-icon="🥇">🥇</div>
+             <div class="icon-chip" data-icon="🏏">🏏</div>
+             <div class="icon-chip" data-icon="⚡">⚡</div>
+             <div class="icon-chip" data-icon="🛡️">🛡️</div>
+             <div class="icon-chip" data-icon="🔥">🔥</div>
+           </div>
+           <input type="hidden" id="inputTourneySelectedLogo" value="🏆">
+         </div>
+
+         <!-- FORMAT SELECTION -->
+         <div class="form-group">
+           <label for="selectTourneyFormat" class="form-label">Tournament Format <span class="req">*</span></label>
+           <div class="modal-input-box">
+             <i class="fa-solid fa-sitemap text-orange"></i>
+             <select id="selectTourneyFormat" required>
+               <option value="League + Playoffs">⭐ League + Playoffs (IPL Style: Table + Q1, Elim, Q2, Final)</option>
+               <option value="Group Stage">⚔️ Group Stage (Groups A & B + Semi-Finals & Final)</option>
+               <option value="League">📊 Round-Robin League (Single Table, Most Points Wins)</option>
+               <option value="Knockout">💥 Knockout (Single Elimination Bracket: QF, SF, Final)</option>
+             </select>
+           </div>
+         </div>
+
+         <!-- DATES ROW -->
+         <div class="form-row-dual">
+           <div class="form-group">
+             <label for="inputTourneyStartDate" class="form-label">Start Date <span class="req">*</span></label>
+             <div class="modal-input-box">
+               <i class="fa-solid fa-calendar-day"></i>
+               <input type="date" id="inputTourneyStartDate" required>
+             </div>
+           </div>
+           <div class="form-group">
+             <label for="inputTourneyEndDate" class="form-label">End Date <span class="req">*</span></label>
+             <div class="modal-input-box">
+               <i class="fa-solid fa-calendar-check"></i>
+               <input type="date" id="inputTourneyEndDate" required>
+             </div>
+           </div>
+         </div>
+
+         <!-- OVERS PER INNING -->
+         <div class="form-group">
+           <label class="form-label">Overs per Inning <span class="req">*</span></label>
+           <div class="overs-quick-pills">
+             <button type="button" class="overs-chip t-overs-chip" data-overs="5">5 Ov</button>
+             <button type="button" class="overs-chip t-overs-chip" data-overs="10">10 Ov</button>
+             <button type="button" class="overs-chip t-overs-chip" data-overs="15">15 Ov</button>
+             <button type="button" class="overs-chip t-overs-chip active" data-overs="20">20 Ov (T20)</button>
+             <button type="button" class="overs-chip t-overs-chip" data-overs="50">50 Ov (ODI)</button>
+           </div>
+           <input type="hidden" id="inputTourneyOvers" value="20">
+         </div>
+
+         <button type="button" class="btn-modal-submit" id="btnWizardNextTo2">
+           NEXT: SELECT TEAMS <i class="fa-solid fa-arrow-right"></i>
+         </button>
+       </div>
+
+       <!-- WIZARD STEP 2: PARTICIPATING TEAMS -->
+       <div class="tourney-wizard-step-pane" id="wStepPane2" style="display:none;">
+         <div class="step-desc-header">
+           <h4>Select Participating Teams</h4>
+           <p>Select existing clubs or squads (<span id="wizardSelectedTeamsCount">0</span> selected)</p>
+         </div>
+
+         <div class="wizard-teams-selection-grid" id="wizardTeamsListContainer">
+           <!-- Dynamically populated selectable teams -->
+         </div>
+
+         <div class="dual-actions-row" style="margin-top:16px;">
+           <button type="button" class="btn-modal-submit secondary-btn" id="btnWizardBackTo1">
+             <i class="fa-solid fa-arrow-left"></i> BACK
+           </button>
+           <button type="button" class="btn-modal-submit" id="btnWizardNextTo3">
+             NEXT: VENUES & RULES <i class="fa-solid fa-arrow-right"></i>
+           </button>
+         </div>
+       </div>
+
+       <!-- WIZARD STEP 3: VENUES & RULES -->
+       <div class="tourney-wizard-step-pane" id="wStepPane3" style="display:none;">
+         <!-- GROUNDS / VENUES LIST -->
+         <div class="form-group">
+           <label class="form-label">Tournament Grounds / Venues <span class="req">*</span></label>
+           <div id="tourneyGroundsList" class="tourney-venues-list">
+             <div class="venue-input-row">
+               <input type="text" class="tourney-ground-field" value="Wankhede Stadium, Mumbai" placeholder="Ground Name & City" required>
+             </div>
+             <div class="venue-input-row">
+               <input type="text" class="tourney-ground-field" value="Chinnaswamy Stadium, Bengaluru" placeholder="Ground Name & City">
+               <button type="button" class="btn-remove-venue"><i class="fa-solid fa-trash-can"></i></button>
+             </div>
+           </div>
+           <button type="button" class="btn-add-venue" id="btnAddGroundRow">
+             <i class="fa-solid fa-plus"></i> Add Another Ground
+           </button>
+         </div>
+
+         <!-- TOURNAMENT RULES -->
+         <div class="form-group">
+           <label class="form-label">Points System & Rules</label>
+           <div class="rules-inputs-grid">
+             <div class="rule-field">
+               <span>Points for Win:</span>
+               <input type="number" id="inputRulePtsWin" value="2" min="1" max="5">
+             </div>
+             <div class="rule-field">
+               <span>Points for Tie / NR:</span>
+               <input type="number" id="inputRulePtsTie" value="1" min="0" max="3">
+             </div>
+             <div class="rule-field">
+               <span>Max Overs / Bowler:</span>
+               <input type="number" id="inputRuleMaxOversBowler" value="4" min="1" max="10">
+             </div>
+           </div>
+         </div>
+
+         <div class="form-group">
+           <label class="designation-toggle">
+             <input type="checkbox" id="checkSuperOverRule" checked>
+             <span class="designation-badge cap">⚡ Play Super Over in case of Tie</span>
+           </label>
+         </div>
+
+         <div class="dual-actions-row" style="margin-top:16px;">
+           <button type="button" class="btn-modal-submit secondary-btn" id="btnWizardBackTo2">
+             <i class="fa-solid fa-arrow-left"></i> BACK
+           </button>
+           <button type="submit" class="btn-modal-submit gold-btn" id="btnCreateTourneySubmit">
+             <i class="fa-solid fa-trophy"></i> LAUNCH TOURNAMENT
+           </button>
+         </div>
+       </div>
+     </form>
+   </div>
+ </div>
+
+ <!-- =========================================
+      POPUP MODAL: CREATE FIXTURE MODAL
+ ========================================== -->
+ <div class="modal-backdrop" id="createFixtureModal" style="display:none;">
+   <div class="team-modal-sheet">
+     <div class="sheet-header">
+       <h3><i class="fa-solid fa-calendar-plus text-orange"></i> Schedule New Match</h3>
+       <button type="button" class="sheet-close-btn" id="createFixtureCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+     </div>
+
+     <form id="createFixtureForm" class="modal-form">
+       <!-- Tournament Group Selection -->
+       <div class="form-group" id="createFixtureGroupWrap">
+         <label class="form-label" for="createFixtureGroupSelect">Tournament Group</label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-layer-group text-orange"></i>
+           <select id="createFixtureGroupSelect">
+             <option value="">All Teams / No Group</option>
+           </select>
+         </div>
+       </div>
+
+       <!-- Competing Teams -->
+       <div class="dual-form-row">
+         <div class="form-group">
+           <label class="form-label" for="createFixtureTeamA">Team 1 (Home) <span class="req">*</span></label>
+           <div class="modal-input-box">
+             <i class="fa-solid fa-shield-halved text-orange"></i>
+             <select id="createFixtureTeamA" required>
+               <!-- Populated dynamically -->
+             </select>
+           </div>
+         </div>
+         <div class="form-group">
+           <label class="form-label" for="createFixtureTeamB">Team 2 (Away) <span class="req">*</span></label>
+           <div class="modal-input-box">
+             <i class="fa-solid fa-shield-halved text-orange"></i>
+             <select id="createFixtureTeamB" required>
+               <!-- Populated dynamically -->
+             </select>
+           </div>
+         </div>
+       </div>
+
+       <!-- Stage / Match Title -->
+       <div class="form-group">
+         <label class="form-label" for="createFixtureStage">Stage / Match Title</label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-tag"></i>
+           <input type="text" id="createFixtureStage" placeholder="e.g. Group A • Match 1 or League Match">
+         </div>
+       </div>
+
+       <!-- Date and Time -->
+       <div class="dual-form-row">
+         <div class="form-group">
+           <label class="form-label" for="createFixtureDate">Match Date <span class="req">*</span></label>
+           <div class="modal-input-box">
+             <i class="fa-solid fa-calendar-day"></i>
+             <input type="date" id="createFixtureDate" required>
+           </div>
+         </div>
+         <div class="form-group">
+           <label class="form-label" for="createFixtureTime">Match Time <span class="req">*</span></label>
+           <div class="modal-input-box">
+             <i class="fa-solid fa-clock"></i>
+             <input type="time" id="createFixtureTime" value="19:30" required>
+           </div>
+         </div>
+       </div>
+
+       <!-- Ground / Venue -->
+       <div class="form-group">
+         <label class="form-label" for="createFixtureGround">Ground / Venue <span class="req">*</span></label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-location-dot text-orange"></i>
+           <input type="text" id="createFixtureGround" placeholder="Stadium or Ground Name" required>
+         </div>
+       </div>
+
+       <button type="submit" class="btn-modal-submit gold-btn" id="btnSubmitCreateFixture">
+         <i class="fa-solid fa-plus"></i> SCHEDULE FIXTURE
+       </button>
+     </form>
+   </div>
+ </div>
+
+ <!-- =========================================
+      POPUP MODAL: EDIT FIXTURE MODAL
+ ========================================== -->
+ <div class="modal-backdrop" id="editFixtureModal" style="display:none;">
+   <div class="team-modal-sheet">
+     <div class="sheet-header">
+       <h3><i class="fa-solid fa-pen-to-square text-orange"></i> Edit Fixture Details</h3>
+       <button type="button" class="sheet-close-btn" id="editFixtureCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+     </div>
+
+     <form id="editFixtureForm" class="modal-form">
+       <input type="hidden" id="editFixtureId" value="">
+       <input type="hidden" id="editFixtureTourneyId" value="">
+
+       <!-- Tournament Group Selection -->
+       <div class="form-group" id="editFixtureGroupWrap">
+         <label class="form-label" for="editFixtureGroupSelect">Tournament Group</label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-layer-group text-orange"></i>
+           <select id="editFixtureGroupSelect">
+             <option value="">All Teams / No Group</option>
+           </select>
+         </div>
+       </div>
+
+       <!-- Competing Teams -->
+       <div class="dual-form-row">
+         <div class="form-group">
+           <label class="form-label" for="editFixtureTeamA">Team 1 <span class="req">*</span></label>
+           <div class="modal-input-box">
+             <i class="fa-solid fa-shield-halved text-orange"></i>
+             <select id="editFixtureTeamA" required>
+               <!-- Populated dynamically -->
+             </select>
+           </div>
+         </div>
+         <div class="form-group">
+           <label class="form-label" for="editFixtureTeamB">Team 2 <span class="req">*</span></label>
+           <div class="modal-input-box">
+             <i class="fa-solid fa-shield-halved text-orange"></i>
+             <select id="editFixtureTeamB" required>
+               <!-- Populated dynamically -->
+             </select>
+           </div>
+         </div>
+       </div>
+
+       <!-- Stage / Match Title -->
+       <div class="form-group">
+         <label class="form-label" for="editFixtureStage">Stage / Match Title</label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-tag"></i>
+           <input type="text" id="editFixtureStage" placeholder="Stage or Match Title">
+         </div>
+       </div>
+
+       <!-- Date & Time -->
+       <div class="dual-form-row">
+         <div class="form-group">
+           <label class="form-label" for="editFixtureDate">Match Date <span class="req">*</span></label>
+           <div class="modal-input-box">
+             <i class="fa-solid fa-calendar-day"></i>
+             <input type="date" id="editFixtureDate" required>
+           </div>
+         </div>
+         <div class="form-group">
+           <label class="form-label" for="editFixtureTime">Match Time <span class="req">*</span></label>
+           <div class="modal-input-box">
+             <i class="fa-solid fa-clock"></i>
+             <input type="time" id="editFixtureTime" required>
+           </div>
+         </div>
+       </div>
+
+       <!-- Ground / Venue -->
+       <div class="form-group">
+         <label class="form-label" for="editFixtureGround">Ground / Venue <span class="req">*</span></label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-location-dot text-orange"></i>
+           <input type="text" id="editFixtureGround" placeholder="Ground Name" required>
+         </div>
+       </div>
+
+       <!-- Match Status -->
+       <div class="form-group">
+         <label class="form-label" for="editFixtureStatus">Match Status</label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-signal text-orange"></i>
+           <select id="editFixtureStatus">
+             <option value="UPCOMING">UPCOMING</option>
+             <option value="LIVE">LIVE</option>
+             <option value="COMPLETED">COMPLETED</option>
+           </select>
+         </div>
+       </div>
+
+       <button type="submit" class="btn-modal-submit gold-btn" id="btnSaveFixtureChanges">
+         <i class="fa-solid fa-check"></i> SAVE CHANGES
+       </button>
+     </form>
+   </div>
+ </div>
+
+ <!-- =========================================
+      POPUP MODAL: DELETE FIXTURE CONFIRMATION
+ ========================================== -->
+ <div class="modal-backdrop" id="deleteFixtureConfirmModal" style="display:none;">
+   <div class="team-modal-sheet delete-confirm-sheet">
+     <div class="sheet-header">
+       <h3 style="color:#ef4444;"><i class="fa-solid fa-triangle-exclamation"></i> Delete Fixture</h3>
+       <button type="button" class="sheet-close-btn" id="deleteFixtureConfirmCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+     </div>
+
+     <div class="modal-form" style="text-align:center;">
+       <div class="delete-warning-icon">🏏</div>
+       <h4 id="deleteFixtureConfirmTitle" style="color:#fff;font-size:16px;margin:8px 0;">Delete Fixture?</h4>
+       <p id="deleteFixtureConfirmMessage" style="color:#94a3b8;font-size:12px;margin-bottom:16px;">
+         Are you sure you want to remove this match from the tournament fixtures schedule?
+       </p>
+
+       <input type="hidden" id="inputDeleteTargetFixtureId" value="">
+
+       <div class="dual-actions-row">
+         <button type="button" class="btn-modal-submit danger-btn-solid" id="btnConfirmDeleteFixtureAction">
+           <i class="fa-solid fa-trash"></i> DELETE MATCH
+         </button>
+         <button type="button" class="btn-modal-submit secondary-btn" id="btnCancelDeleteFixtureAction">
+           CANCEL
+         </button>
+       </div>
+     </div>
+   </div>
+ </div>
+
+ <!-- =========================================
+      POPUP MODAL: ADD TEAM TO TOURNAMENT
+ ========================================== -->
+ <div class="modal-backdrop" id="addTeamToTourneyModal" style="display:none;">
+   <div class="team-modal-sheet">
+     <div class="sheet-header">
+       <h3><i class="fa-solid fa-user-plus text-orange"></i> Add Team to Tournament</h3>
+       <button type="button" class="sheet-close-btn" id="addTeamToTourneyCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+     </div>
+
+     <form id="addTeamToTourneyForm" class="modal-form">
+       <div class="form-group">
+         <label class="form-label">Select Team to Add</label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-shield-halved text-orange"></i>
+           <select id="selectAddTourneyTeam">
+             <!-- Dynamically populated with available clubs -->
+           </select>
+         </div>
+       </div>
+
+       <button type="submit" class="btn-modal-submit" id="btnConfirmAddTeamToTourney">
+         <i class="fa-solid fa-plus"></i> ADD TEAM
+       </button>
+     </form>
+   </div>
+ </div>
+
+ <!-- =========================================
+      POPUP MODAL: CREATE / EDIT GROUP
+ ========================================== -->
+ <div class="modal-backdrop" id="groupManageModal" style="display:none;">
+   <div class="team-modal-sheet">
+     <div class="sheet-header">
+       <h3><i class="fa-solid fa-layer-group text-orange"></i> <span id="groupModalTitleText">Create Group</span></h3>
+       <button type="button" class="sheet-close-btn" id="groupManageModalCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+     </div>
+
+     <form id="groupManageForm" class="modal-form">
+       <input type="hidden" id="inputEditGroupId" value="">
+
+       <div class="form-group">
+         <label for="inputGroupNameField" class="form-label">Group Name <span class="req">*</span></label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-layer-group text-orange"></i>
+           <input type="text" id="inputGroupNameField" placeholder="e.g. Group A, Group B, Pool 1" required>
+         </div>
+         <p class="form-hint" style="margin-top:6px; font-size:11px; color:#888888;">Enter a descriptive name for this group or pool stage.</p>
+       </div>
+
+       <button type="submit" class="btn-modal-submit" id="btnSaveGroupSubmit">
+         <i class="fa-solid fa-check"></i> SAVE GROUP
+       </button>
+     </form>
+   </div>
+ </div>
+
+ <!-- =========================================
+      POPUP MODAL: ASSIGN TEAM TO GROUP
+ ========================================== -->
+ <div class="modal-backdrop" id="assignTeamToGroupModal" style="display:none;">
+   <div class="team-modal-sheet">
+     <div class="sheet-header">
+       <h3><i class="fa-solid fa-user-plus text-orange"></i> Add Team to <span id="assignGroupModalTargetName">Group</span></h3>
+       <button type="button" class="sheet-close-btn" id="assignTeamToGroupCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+     </div>
+
+     <form id="assignTeamToGroupForm" class="modal-form">
+       <input type="hidden" id="inputAssignTargetGroupId" value="">
+
+       <div class="form-group">
+         <label class="form-label">Select Team to Assign <span class="req">*</span></label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-shield-halved text-orange"></i>
+           <select id="selectAssignTeamToGroup" required>
+             <!-- Dynamically populated -->
+           </select>
+         </div>
+         <p class="form-hint" style="margin-top:6px; font-size:11px; color:#888888;">Select an existing tournament team to place in this group.</p>
+       </div>
+
+       <button type="submit" class="btn-modal-submit" id="btnConfirmAssignTeam">
+         <i class="fa-solid fa-plus"></i> ASSIGN TO GROUP
+       </button>
+     </form>
+   </div>
+ </div>
+
+ <!-- =========================================
+      POPUP MODAL: MOVE TEAM TO ANOTHER GROUP
+ ========================================== -->
+ <div class="modal-backdrop" id="moveTeamGroupModal" style="display:none;">
+   <div class="team-modal-sheet">
+     <div class="sheet-header">
+       <h3><i class="fa-solid fa-arrow-right-arrow-left text-orange"></i> Move Team to Group</h3>
+       <button type="button" class="sheet-close-btn" id="moveTeamGroupCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+     </div>
+
+     <form id="moveTeamGroupForm" class="modal-form">
+       <input type="hidden" id="inputMoveTeamName" value="">
+       <input type="hidden" id="inputMoveCurrentGroupId" value="">
+
+       <div class="fixture-matchup-summary" id="moveTeamInfoSummary" style="margin-bottom:14px; font-weight:700; color:#ffffff;">
+         Moving Team from Group
+       </div>
+
+       <div class="form-group">
+         <label class="form-label">Select Destination Group <span class="req">*</span></label>
+         <div class="modal-input-box">
+           <i class="fa-solid fa-layer-group text-orange"></i>
+           <select id="selectMoveTargetGroupId" required>
+             <!-- Dynamically populated with other groups -->
+           </select>
+         </div>
+       </div>
+
+       <button type="submit" class="btn-modal-submit" id="btnConfirmMoveTeam">
+         <i class="fa-solid fa-check"></i> MOVE TEAM
+       </button>
+     </form>
+   </div>
+ </div>
+
+ <!-- =========================================
+      POPUP MODAL: DELETE GROUP CONFIRMATION
+ ========================================== -->
+ <div class="modal-backdrop" id="deleteGroupConfirmModal" style="display:none;">
+   <div class="team-modal-sheet delete-confirm-sheet">
+     <div class="sheet-header">
+       <h3 style="color:#ef4444;"><i class="fa-solid fa-triangle-exclamation"></i> Delete Group</h3>
+       <button type="button" class="sheet-close-btn" id="deleteGroupConfirmCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+     </div>
+
+     <div class="modal-form" style="text-align:center;">
+       <div class="delete-warning-icon">🛡️</div>
+       <h4 id="deleteGroupConfirmTitle" style="color:#fff;font-size:16px;margin:8px 0;">Delete Group?</h4>
+       <p id="deleteGroupConfirmMessage" style="color:#94a3b8;font-size:12px;margin-bottom:16px;">
+         Are you sure you want to delete this group? All assigned teams will be safely preserved in the tournament and unassigned from this group.
+       </p>
+
+       <input type="hidden" id="inputDeleteTargetGroupId" value="">
+
+       <div class="dual-actions-row">
+         <button type="button" class="btn-modal-submit danger-btn-solid" id="btnConfirmDeleteGroupAction">
+           <i class="fa-solid fa-trash"></i> DELETE GROUP
+         </button>
+         <button type="button" class="btn-modal-submit secondary-btn" id="btnCancelDeleteGroupAction">
+           CANCEL
+         </button>
+       </div>
+     </div>
+   </div>
+ </div>
+
+ <script src="script.js"></script>
+</body>
+</html>

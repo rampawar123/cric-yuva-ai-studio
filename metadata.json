@@ -1,0 +1,8 @@
+{
+  "name": "Yashwin App Store",
+  "description": "App store featuring Vansh Calculator, Cric Yuva, and other mobile web applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

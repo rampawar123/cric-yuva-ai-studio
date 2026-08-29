@@ -1,0 +1,14 @@
+{
+  "name": "yashwin-app-store",
+  "version": "1.0.0",
+  "description": "Yashwin App Store with Vansh Calculator and Cric Yuva",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "echo 'Static app ready'",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
